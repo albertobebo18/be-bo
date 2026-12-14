@@ -165,6 +165,145 @@ footer a:hover{color:var(--ink)}
 
 /* menu con BeBo IT: su telefono le voci restano su una riga e la fila scorre */
 @media (max-width:760px){.nav-links{gap:18px}.nav-links a{white-space:nowrap;flex-shrink:0}}
+
+/* ===== Pagina BeBo IT nello stile BeBoCom (schede bordeaux, striscia scura, oro) ===== */
+/* nizioleti: componente di Gemini (14/12/2026), carattere Stardos Stencil 400, licenza OFL */
+@font-face{font-family:'Stardos Stencil';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/stardos-stencil-400.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/cormorant-garamond-700.woff2') format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/dm-sans-700.woff2') format('woff2')}
+.tel{--t-burgundy:#80072a;--t-gold:#c8a96e;--t-gold-dark:#a3823f;--t-white:#fff;padding:44px 0 88px}
+.tel .num,.t-price-big,.t-plan-price{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.t-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.t-pill-ink{display:inline-block;background:var(--ink);color:var(--t-white);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.t-tag{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--t-gold-dark);border-left:2px solid var(--t-gold);padding-left:12px}
+.t-lead{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(30px,3.9vw,44px);line-height:1.1;color:var(--ink);max-width:31ch;margin-bottom:26px}
+.t-card{background:var(--t-white);border:1px solid var(--t-gold);border-radius:20px;overflow:hidden}
+.t-hero{background:var(--t-burgundy);color:var(--t-white);padding:34px 36px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.t-badge{display:inline-block;background:var(--t-gold);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.t-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(28px,3.4vw,38px);line-height:1.08;margin-bottom:12px}
+.t-desc{font-size:16px;line-height:1.6;color:rgba(255,255,255,.92);max-width:34em}
+.t-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.t-btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:99px;border:1.5px solid transparent}
+.t-btn-light{background:var(--t-white);color:var(--t-burgundy)}
+.t-btn-line{border-color:rgba(255,255,255,.7);color:var(--t-white)}
+.t-btn-red{background:var(--t-burgundy);color:var(--t-white)}
+.t-btn:hover{opacity:.9}
+.t-btn svg{width:17px;height:17px;fill:currentColor}
+.t-price{background:var(--t-white);color:var(--ink);border-radius:16px;padding:24px 22px;text-align:center}
+.t-price-lbl{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t-burgundy)}
+.t-price-big{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:72px;line-height:.95;margin:8px 0 6px}
+.t-price-per{font-size:14px;font-weight:700}
+.t-price-alt{margin-top:12px;padding-top:10px;border-top:1px solid var(--t-gold);font-size:13.5px;font-weight:700;color:var(--t-burgundy)}
+.t-strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--ink);color:var(--t-white);text-align:center}
+.t-strip div{padding:16px 10px}
+.t-strip div+div{border-left:1px solid rgba(200,169,110,.35)}
+.t-strip b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:26px;line-height:1.1;color:var(--t-gold)}
+.t-strip span{display:block;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-top:4px}
+.t-body{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;padding:30px 36px 32px}
+.t-sec-head{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--t-burgundy);margin-bottom:14px}
+.t-checks{list-style:none;display:flex;flex-direction:column;gap:10px}
+.t-checks li{position:relative;padding-left:30px;font-size:15px;line-height:1.45;color:var(--ink)}
+.t-checks li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--t-burgundy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.2 10.4l3 3 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.t-checks--2col{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.t-bill{background:var(--paper);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.t-bill div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px}
+.t-bill b{font-weight:700;white-space:nowrap}
+.t-bill div>:last-child{white-space:nowrap;text-align:right}
+.t-bill .tot{margin-top:4px;padding-top:12px;border-top:1px solid var(--t-gold);font-weight:700}
+.t-block{margin-top:56px}
+.t-plans-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.t-plans-head .t-sec-head{margin-bottom:0}
+.t-plans-sub{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-gold-dark)}
+.t-plans{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.t-plan{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:26px 14px 22px;text-align:center;position:relative}
+.t-plan--top{background:var(--t-burgundy);border-color:var(--t-burgundy);color:var(--t-white)}
+.t-flag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--t-gold);color:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:99px;white-space:nowrap}
+
+    .nizioleto {
+      --u: calc(var(--nizioleto-max-w, 160px) / 10);
+      font-size: var(--u);
+      display: inline-flex; width: fit-content; max-width: var(--nizioleto-max-w, 160px);
+      box-sizing: border-box; align-items: center; justify-content: center;
+      padding: 0.22em;
+      background-color: #f5f2eb;
+      background-image:
+        radial-gradient(rgba(110, 100, 85, 0.06) 1px, transparent 0),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+      background-size: 0.6em 0.6em, 8em 8em;
+      border-radius: 0.07em;
+      border: 0.05em solid rgba(55, 48, 38, 0.25);
+      box-shadow: 0 0.12em 0.24em rgba(0, 0, 0, 0.15), 0 0.03em 0.06em rgba(0, 0, 0, 0.10), inset 0 0.04em 0.06em rgba(255, 255, 255, 0.75);
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .nizioleto__cornice {
+      display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+      padding: 0.58em 0.78em 0.52em 0.78em;
+      border: 0.14em solid #1c1b1a; border-radius: 0.04em;
+    }
+    .nizioleto__testo {
+      font-family: 'Stardos Stencil', Georgia, serif; font-weight: 400; color: #1c1b1a;
+      text-transform: uppercase; line-height: 0.95; white-space: nowrap; text-align: center;
+      font-size: 1.18em; letter-spacing: 0.04em;
+    }
+
+.t-plan .nizioleto{--nizioleto-max-w:160px}
+.t-plan-hours{margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-burgundy)}
+.t-plan--top .t-plan-hours{color:var(--t-gold)}
+.t-plan-price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:44px;line-height:1;margin-top:14px;white-space:nowrap}
+.t-plan-per{font-size:12.5px;font-weight:700;margin-top:4px}
+.t-plan-how{font-size:13.5px;line-height:1.45;margin-top:14px;padding-top:12px;border-top:1px solid var(--t-gold)}
+.t-plan--top .t-plan-how{border-top-color:rgba(200,169,110,.6)}
+.t-note{font-size:14px;line-height:1.7;color:var(--ink-soft);margin-top:18px;max-width:860px}
+.t-note a,.t-why a{color:var(--t-burgundy)}
+.t-addon{border:2px solid var(--t-burgundy);border-radius:16px;background:var(--t-white);padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.t-addon-tag{display:inline-block;background:var(--t-burgundy);color:var(--t-white);font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 11px;border-radius:99px;margin-bottom:8px}
+.t-addon h3{font-size:19px;font-weight:700;margin-bottom:4px}
+.t-addon p{font-size:15px;line-height:1.55;color:var(--ink)}
+.t-why{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);padding:26px 28px;margin-top:20px}
+@media (max-width:980px){.t-plans{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:26px}}
+@media (max-width:860px){.t-hero{grid-template-columns:1fr;padding:28px 24px}.t-body{grid-template-columns:1fr;padding:24px}.t-checks--2col{grid-template-columns:1fr}}
+@media (max-width:640px){.tel{padding-top:30px}.t-strip{grid-template-columns:1fr}.t-strip div+div{border-left:none;border-top:1px solid rgba(200,169,110,.35)}
+.t-plans{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;row-gap:24px}.t-plan{padding:24px 8px 18px}.t-plan .nizioleto{--nizioleto-max-w:140px}.t-plan-price{font-size:36px}
+.t-addon{flex-direction:column;align-items:flex-start;padding:22px}.t-why{padding:22px}.t-price-big{font-size:60px}}
+
+/* ===== Home nello stile dei volantini ===== */
+.t-red{color:var(--t-burgundy)}
+.t-lead--home{max-width:22ch;font-size:clamp(34px,5vw,56px)}
+.t-price--link{display:block;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.t-price--link:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.t-h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(24px,2.6vw,30px);line-height:1.15;color:var(--ink)}
+.t-p{font-size:16px;line-height:1.7;color:var(--ink)}
+.t-body--venezia{align-items:center}
+.t-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.t-box{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:22px 20px}
+.t-box h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:22px;line-height:1.15;margin-bottom:8px}
+.t-box p{font-size:14.5px;line-height:1.6;color:var(--ink-soft)}
+.t-svc{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;overflow:hidden}
+.t-svc-row{display:grid;grid-template-columns:44px minmax(0,1fr) 28px;gap:18px;align-items:center;padding:18px 24px;text-decoration:none;color:var(--ink)}
+.t-svc-row+.t-svc-row{border-top:1px solid var(--line)}
+.t-svc-row:hover{background:var(--paper)}
+.t-num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--t-burgundy);color:var(--t-white);font-size:14px;font-weight:700}
+.t-svc-row h3{font-size:17px;font-weight:700;margin-bottom:2px}
+.t-svc-row p{font-size:14.5px;line-height:1.55;color:var(--ink-soft)}
+.t-arr{font-size:20px;color:var(--t-burgundy);text-align:right}
+a.t-plans-sub{text-decoration:none}
+.t-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);color:var(--t-white);border-radius:16px;overflow:hidden}
+.t-steps>div{padding:24px 22px}
+.t-steps>div+div{border-left:1px solid rgba(200,169,110,.35)}
+.t-steps b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:40px;line-height:1;color:var(--t-gold);font-variant-numeric:lining-nums}
+.t-steps h3{font-size:16px;font-weight:700;margin:10px 0 6px}
+.t-steps p{font-size:14px;line-height:1.6;color:rgba(255,255,255,.82)}
+.t-case{display:block}
+.t-case h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(24px,2.6vw,30px);line-height:1.15;margin:4px 0 12px}
+.t-case p{max-width:760px}
+.t-case p+p{margin-top:10px}
+.t-moral{margin-top:16px!important;background:var(--paper);border-left:3px solid var(--t-gold);border-radius:8px;padding:12px 16px;font-weight:700}
+.t-more{display:inline-block;margin-top:14px;font-size:14px;font-weight:700;color:var(--t-burgundy);text-decoration:none}
+.tel-dono .dono-band{padding:40px 0 0}
+.tel-dono .dono-card{border:2px solid var(--t-burgundy,#80072a);border-radius:16px;padding:24px 28px 24px 22px}
+.tel-dono .dono-btn{border-radius:99px}
+@media (max-width:980px){.t-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.t-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.t-steps>div:nth-child(3){border-left:none}.t-steps>div:nth-child(n+3){border-top:1px solid rgba(200,169,110,.35)}}
+@media (max-width:640px){.t-grid4,.t-steps{grid-template-columns:1fr}.t-steps>div+div{border-left:none;border-top:1px solid rgba(200,169,110,.35)}.t-svc-row{grid-template-columns:40px minmax(0,1fr);padding:16px 18px}.t-arr{display:none}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"BeBo","url":"https://www.be-bo.it/","telephone":"+39 041 0980245","email":"info@be-bo.it","hasMap":"https://maps.google.com/?cid=16545685390675159264","sameAs":["https://www.linkedin.com/company/120654359/","https://maps.google.com/?cid=16545685390675159264"],"areaServed":{"@type":"City","name":"Venezia"},"slogan":"Tecnologia su misura, dove non arriva nessuno","description":"Reti Wi-Fi, videosorveglianza, linee in fibra, telefonia e citofoni, assistenza continuativa e consulenza per hotel, affitti turistici, ristoranti, uffici e case di Venezia."}</script>
 </head>
@@ -179,19 +318,41 @@ footer a:hover{color:var(--ink)}
 </header>
 
 <main id="contenuto">
-
-<section class="hero">
-  <div class="wrap">
-    <span class="kicker">Assistenza informatica · Venezia</span>
-    <h1>Tecnologia su misura, <span>dove non arriva nessuno.</span></h1>
-    <p class="lead">Reti Wi-Fi, telecamere, linee in fibra, telefoni e citofoni per hotel, affitti turistici, ristoranti e uffici di Venezia. Li progettiamo per questi edifici, li installiamo, e poi restiamo: chi ci richiama trova qualcuno che il suo impianto lo conosce già.</p>
-    <div class="ctas">
-      <a class="btn" href="https://wa.me/393515008464?text=Ciao%2C%20vorrei%20parlare%20con%20BeBo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg>Scrivici su WhatsApp</a>
-      <a class="btn btn-ghost" href="servizi.html">Cosa facciamo</a>
-    </div>
-  </div>
-</section>
-
+<div class="tel" style="padding-bottom:0">
+<div class="wrap">
+<div class="t-top"><span class="t-pill-ink">BeBo</span><span class="t-tag">Assistenza informatica · Venezia</span></div>
+<h1 class="t-lead t-lead--home">Tecnologia su misura, <span class="t-red">dove non arriva nessuno.</span></h1>
+<div class="t-card">
+<div class="t-hero">
+<div>
+<div class="t-badge">Reti · Sicurezza · Assistenza</div>
+<h2 class="t-title">Progettiamo, installiamo, e poi restiamo.</h2>
+<p class="t-desc">Reti Wi-Fi, telecamere, linee in fibra, telefoni e citofoni per hotel, affitti turistici, ristoranti e uffici di Venezia. Li progettiamo per questi edifici, li installiamo, e poi restiamo: chi ci richiama trova qualcuno che il suo impianto lo conosce già.</p>
+<div class="t-ctas"><a class="t-btn t-btn-light" href="https://wa.me/393515008464?text=Ciao%2C%20vorrei%20parlare%20con%20BeBo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.51-3.92-4.65-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.56.79 1.93.86 2.07.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.57.16.27.71 1.18 1.53 1.91 1.05.94 1.94 1.23 2.22 1.37.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33z"/></svg>Scrivici su WhatsApp</a><a class="t-btn t-btn-line" href="servizi.html">Cosa facciamo</a></div>
+</div>
+<a class="t-price t-price--link" href="bebo-it.html">
+<div class="t-price-lbl">Novità · BeBo IT</div>
+<div class="t-price-big">€ 275</div>
+<div class="t-price-per">al mese · il tuo IT manager, part-time</div>
+<div class="t-price-alt">Scopri i cinque piani →</div>
+</a>
+</div>
+<div class="t-strip">
+<div><b>Sopralluogo</b><span>Gratuito e senza impegno</span></div>
+<div><b>Un referente</b><span>Dal sopralluogo in poi</span></div>
+<div><b>Tutto documentato</b><span>Chi viene dopo sa dove mettere le mani</span></div>
+</div>
+<div class="t-body t-body--venezia">
+<div>
+<div class="t-sec-head">Perché Venezia è diversa</div>
+<h3 class="t-h3">Qui la tecnologia deve fare i conti con i muri.</h3>
+</div>
+<div><p class="t-p">Pietra di mezzo metro, travi a vista, solai che non si possono forare, appartamenti sparsi nello stesso palazzo. Una rete che altrove funziona da sola, qui va pensata stanza per stanza. È il lavoro che facciamo.</p></div>
+</div>
+</div>
+</div>
+</div>
+<div class="tel-dono">
 <section class="dono-band" id="natale">
   <div class="wrap">
     <div class="dono-card">
@@ -206,82 +367,50 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 <script>(function () { var d = document.getElementById('natale'); if (d && new Date() >= new Date('2026-12-24T00:00:00+01:00')) d.hidden = true; })();</script>
-
-<section class="band">
-  <div class="wrap">
-    <div>
-      <span class="kicker">Perché Venezia è diversa</span>
-      <h2 class="h2">Qui la tecnologia deve fare i conti con i muri.</h2>
-    </div>
-    <div>
-      <p>Pietra di mezzo metro, travi a vista, solai che non si possono forare, appartamenti sparsi nello stesso palazzo. Una rete che altrove funziona da sola, qui va pensata stanza per stanza. È il lavoro che facciamo.</p>
-      <span class="rule"></span>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">Per chi lavoriamo</span>
-      <h2>Posti che non possono fermarsi.</h2>
-    </div>
-    <div class="audience">
-      <article><h3>Hotel e affitti turistici</h3><p>Il Wi-Fi che regge quando la struttura è piena, telecamere a norma, la reception che vede tutto da un'app. E più appartamenti sotto un'unica rete.</p></article>
-      <article><h3>Ristoranti e locali</h3><p>Cassa, POS e prenotazioni che non si fermano nel momento peggiore, nemmeno quando cade la linea. Un telefono che risponde anche quando siete chiusi.</p></article>
-      <article><h3>Uffici e sedi</h3><p>Reti su più sedi, linee in fibra, centralino, armadio di rete in ordine e corrente di riserva quando salta la luce.</p></article>
-      <article><h3>Case private</h3><p>Wi-Fi in ogni stanza, anche dietro i muri spessi. Il citofono che squilla sul telefono, le telecamere da guardare quando sei fuori.</p></article>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">Cosa facciamo</span>
-      <h2>Cinque cose, fatte bene.</h2>
-      <p>Non facciamo tutto. Facciamo queste, e le seguiamo nel tempo.</p>
-    </div>
-    <div class="svc-list">
-      <a class="svc" href="servizi.html#reti"><span class="n num">01</span><h3>Reti Wi-Fi</h3><p>Progettate stanza per stanza, con la rete degli ospiti separata da quella di lavoro.</p><span class="arr" aria-hidden="true">→</span></a>
-      <a class="svc" href="servizi.html#videosorveglianza"><span class="n num">02</span><h3>Videosorveglianza</h3><p>Registrazione in sede, visione dall'app, cartello e informativa GDPR preparati da noi.</p><span class="arr" aria-hidden="true">→</span></a>
-      <a class="svc" href="servizi.html#telefonia"><span class="n num">03</span><h3>Telefonia, linee e citofoni</h3><p>Linee in fibra con la riserva 4G, centralini, risponditori e citofoni che aprono la porta dal telefono.</p><span class="arr" aria-hidden="true">→</span></a>
-      <a class="svc" href="servizi.html#assistenza"><span class="n num">04</span><h3>Assistenza continuativa</h3><p>Monitoraggio della rete, ore di intervento incluse e precedenza sulle emergenze.</p><span class="arr" aria-hidden="true">→</span></a>
-      <a class="svc" href="servizi.html#consulenza"><span class="n num">05</span><h3>Consulenza e AI in sede</h3><p>Progetti su misura, anche di intelligenza artificiale che lavora in azienda senza far uscire i dati.</p><span class="arr" aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="how">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="kicker">Come lavoriamo</span>
-      <h2>Un solo referente, dal sopralluogo in poi.</h2>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="n num">1</div><h3>Sopralluogo</h3><p>Veniamo a vedere: muri, piani, quello che c'è già e quello che non funziona.</p></div>
-      <div class="step"><div class="n num">2</div><h3>Progetto e preventivo</h3><p>Un preventivo scritto, con il materiale voce per voce e le ore di lavoro stimate.</p></div>
-      <div class="step"><div class="n num">3</div><h3>Installazione</h3><p>Cavi e punti rete con elettricisti di fiducia. Configurazione e collaudo li facciamo noi.</p></div>
-      <div class="step"><div class="n num">4</div><h3>E poi restiamo</h3><p>Ogni impianto viene documentato: apparati, collegamenti, accessi. Chi interviene dopo sa dove mettere le mani.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="case">
-  <div class="wrap">
-    <div>
-      <span class="kicker">Un caso, senza nomi</span>
-      <h2 class="h2">Il telefono rispondeva e riattaccava. Tutti i sabati.</h2>
-    </div>
-    <div>
-      <p>Un negozio del centro perdeva le telefonate del fine settimana, e nessuno se n'era accorto: un telefono che non squilla sembra una giornata tranquilla.</p>
-      <p>Non era un guasto. Il centralino era configurato per chiudere le chiamate fuori dall'orario d'ufficio, senza un messaggio e senza segreteria. Bastava una riga, ma bisognava sapere dove guardare.</p>
-      <p class="moral">Su un numero commerciale, fuori orario non si chiude mai la chiamata: si lascia un messaggio.</p>
-      <a class="more" href="https://www.linkedin.com/company/120654359/" target="_blank" rel="noopener">Altri casi su LinkedIn →</a>
-    </div>
-  </div>
-</section>
-
+</div>
+<div class="tel" style="padding-top:0">
+<div class="wrap">
+<div class="t-block">
+<div class="t-plans-head"><div class="t-sec-head">Per chi lavoriamo</div><div class="t-plans-sub">Posti che non possono fermarsi</div></div>
+<div class="t-grid4">
+<div class="t-box"><h3>Hotel e affitti turistici</h3><p>Il Wi-Fi che regge quando la struttura è piena, telecamere a norma, la reception che vede tutto da un'app. E più appartamenti sotto un'unica rete.</p></div>
+<div class="t-box"><h3>Ristoranti e locali</h3><p>Cassa, POS e prenotazioni che non si fermano nel momento peggiore, nemmeno quando cade la linea. Un telefono che risponde anche quando siete chiusi.</p></div>
+<div class="t-box"><h3>Uffici e sedi</h3><p>Reti su più sedi, linee in fibra, centralino, armadio di rete in ordine e corrente di riserva quando salta la luce.</p></div>
+<div class="t-box"><h3>Case private</h3><p>Wi-Fi in ogni stanza, anche dietro i muri spessi. Il citofono che squilla sul telefono, le telecamere da guardare quando sei fuori.</p></div>
+</div>
+</div>
+<div class="t-block">
+<div class="t-plans-head"><div class="t-sec-head">Cosa facciamo · Cinque cose, fatte bene</div><a class="t-plans-sub" href="servizi.html">Tutti i servizi →</a></div>
+<div class="t-svc">
+<a class="t-svc-row" href="servizi.html#reti"><span class="t-num num">01</span><div><h3>Reti Wi-Fi</h3><p>Progettate stanza per stanza, con la rete degli ospiti separata da quella di lavoro.</p></div><span class="t-arr" aria-hidden="true">→</span></a>
+<a class="t-svc-row" href="servizi.html#videosorveglianza"><span class="t-num num">02</span><div><h3>Videosorveglianza</h3><p>Registrazione in sede, visione dall'app, cartello e informativa GDPR preparati da noi.</p></div><span class="t-arr" aria-hidden="true">→</span></a>
+<a class="t-svc-row" href="servizi.html#telefonia"><span class="t-num num">03</span><div><h3>Telefonia, linee e citofoni</h3><p>Linee in fibra con la riserva 4G, centralini, risponditori e citofoni che aprono la porta dal telefono.</p></div><span class="t-arr" aria-hidden="true">→</span></a>
+<a class="t-svc-row" href="servizi.html#assistenza"><span class="t-num num">04</span><div><h3>Assistenza continuativa</h3><p>Monitoraggio della rete, ore di intervento incluse e precedenza sulle emergenze.</p></div><span class="t-arr" aria-hidden="true">→</span></a>
+<a class="t-svc-row" href="servizi.html#consulenza"><span class="t-num num">05</span><div><h3>Consulenza e AI in sede</h3><p>Progetti su misura, anche di intelligenza artificiale che lavora in azienda senza far uscire i dati.</p></div><span class="t-arr" aria-hidden="true">→</span></a>
+</div>
+<p class="t-note">Non facciamo tutto. Facciamo queste, e le seguiamo nel tempo.</p>
+</div>
+<div class="t-block">
+<div class="t-plans-head"><div class="t-sec-head">Come lavoriamo · Un solo referente, dal sopralluogo in poi</div></div>
+<div class="t-steps">
+<div><b>1</b><h3>Sopralluogo</h3><p>Veniamo a vedere: muri, piani, quello che c'è già e quello che non funziona.</p></div>
+<div><b>2</b><h3>Progetto e preventivo</h3><p>Un preventivo scritto, con il materiale voce per voce e le ore di lavoro stimate.</p></div>
+<div><b>3</b><h3>Installazione</h3><p>Cavi e punti rete con elettricisti di fiducia. Configurazione e collaudo li facciamo noi.</p></div>
+<div><b>4</b><h3>E poi restiamo</h3><p>Ogni impianto viene documentato: apparati, collegamenti, accessi. Chi interviene dopo sa dove mettere le mani.</p></div>
+</div>
+</div>
+<div class="t-block">
+<div class="t-addon t-case">
+<div class="t-addon-tag">Un caso, senza nomi</div>
+<h3>Il telefono rispondeva e riattaccava. Tutti i sabati.</h3>
+<p>Un negozio del centro perdeva le telefonate del fine settimana, e nessuno se n'era accorto: un telefono che non squilla sembra una giornata tranquilla.</p>
+<p>Non era un guasto. Il centralino era configurato per chiudere le chiamate fuori dall'orario d'ufficio, senza un messaggio e senza segreteria. Bastava una riga, ma bisognava sapere dove guardare.</p>
+<p class="t-moral">Su un numero commerciale, fuori orario non si chiude mai la chiamata: si lascia un messaggio.</p>
+<a class="t-more" href="https://www.linkedin.com/company/120654359/" target="_blank" rel="noopener">Altri casi su LinkedIn →</a>
+</div>
+</div>
+</div>
+</div>
 <section class="contact" id="contatti">
   <div class="wrap">
     <div>

@@ -137,6 +137,143 @@ footer a:hover{color:var(--ink)}
 
 /* menu con BeBo IT: su telefono le voci restano su una riga e la fila scorre */
 @media (max-width:760px){.nav-links{gap:18px}.nav-links a{white-space:nowrap;flex-shrink:0}}
+
+/* ===== Pagina BeBo IT nello stile BeBoCom (schede bordeaux, striscia scura, oro) ===== */
+/* nizioleti: componente di Gemini (14/12/2026), carattere Stardos Stencil 400, licenza OFL */
+@font-face{font-family:'Stardos Stencil';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/stardos-stencil-400.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/cormorant-garamond-700.woff2') format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/dm-sans-700.woff2') format('woff2')}
+.tel{--t-burgundy:#80072a;--t-gold:#c8a96e;--t-gold-dark:#a3823f;--t-white:#fff;padding:44px 0 88px}
+.tel .num,.t-price-big,.t-plan-price{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.t-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.t-pill-ink{display:inline-block;background:var(--ink);color:var(--t-white);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.t-tag{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--t-gold-dark);border-left:2px solid var(--t-gold);padding-left:12px}
+.t-lead{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(30px,3.9vw,44px);line-height:1.1;color:var(--ink);max-width:31ch;margin-bottom:26px}
+.t-card{background:var(--t-white);border:1px solid var(--t-gold);border-radius:20px;overflow:hidden}
+.t-hero{background:var(--t-burgundy);color:var(--t-white);padding:34px 36px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.t-badge{display:inline-block;background:var(--t-gold);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.t-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(28px,3.4vw,38px);line-height:1.08;margin-bottom:12px}
+.t-desc{font-size:16px;line-height:1.6;color:rgba(255,255,255,.92);max-width:34em}
+.t-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.t-btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:99px;border:1.5px solid transparent}
+.t-btn-light{background:var(--t-white);color:var(--t-burgundy)}
+.t-btn-line{border-color:rgba(255,255,255,.7);color:var(--t-white)}
+.t-btn-red{background:var(--t-burgundy);color:var(--t-white)}
+.t-btn:hover{opacity:.9}
+.t-btn svg{width:17px;height:17px;fill:currentColor}
+.t-price{background:var(--t-white);color:var(--ink);border-radius:16px;padding:24px 22px;text-align:center}
+.t-price-lbl{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t-burgundy)}
+.t-price-big{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:72px;line-height:.95;margin:8px 0 6px}
+.t-price-per{font-size:14px;font-weight:700}
+.t-price-alt{margin-top:12px;padding-top:10px;border-top:1px solid var(--t-gold);font-size:13.5px;font-weight:700;color:var(--t-burgundy)}
+.t-strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--ink);color:var(--t-white);text-align:center}
+.t-strip div{padding:16px 10px}
+.t-strip div+div{border-left:1px solid rgba(200,169,110,.35)}
+.t-strip b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:26px;line-height:1.1;color:var(--t-gold)}
+.t-strip span{display:block;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-top:4px}
+.t-body{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;padding:30px 36px 32px}
+.t-sec-head{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--t-burgundy);margin-bottom:14px}
+.t-checks{list-style:none;display:flex;flex-direction:column;gap:10px}
+.t-checks li{position:relative;padding-left:30px;font-size:15px;line-height:1.45;color:var(--ink)}
+.t-checks li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--t-burgundy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.2 10.4l3 3 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.t-checks--2col{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.t-bill{background:var(--paper);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.t-bill div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px}
+.t-bill b{font-weight:700;white-space:nowrap}
+.t-bill div>:last-child{white-space:nowrap;text-align:right}
+.t-bill .tot{margin-top:4px;padding-top:12px;border-top:1px solid var(--t-gold);font-weight:700}
+.t-block{margin-top:56px}
+.t-plans-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.t-plans-head .t-sec-head{margin-bottom:0}
+.t-plans-sub{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-gold-dark)}
+.t-plans{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.t-plan{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:26px 14px 22px;text-align:center;position:relative}
+.t-plan--top{background:var(--t-burgundy);border-color:var(--t-burgundy);color:var(--t-white)}
+.t-flag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--t-gold);color:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:99px;white-space:nowrap}
+
+    .nizioleto {
+      --u: calc(var(--nizioleto-max-w, 160px) / 10);
+      font-size: var(--u);
+      display: inline-flex; width: fit-content; max-width: var(--nizioleto-max-w, 160px);
+      box-sizing: border-box; align-items: center; justify-content: center;
+      padding: 0.22em;
+      background-color: #f5f2eb;
+      background-image:
+        radial-gradient(rgba(110, 100, 85, 0.06) 1px, transparent 0),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+      background-size: 0.6em 0.6em, 8em 8em;
+      border-radius: 0.07em;
+      border: 0.05em solid rgba(55, 48, 38, 0.25);
+      box-shadow: 0 0.12em 0.24em rgba(0, 0, 0, 0.15), 0 0.03em 0.06em rgba(0, 0, 0, 0.10), inset 0 0.04em 0.06em rgba(255, 255, 255, 0.75);
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .nizioleto__cornice {
+      display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+      padding: 0.58em 0.78em 0.52em 0.78em;
+      border: 0.14em solid #1c1b1a; border-radius: 0.04em;
+    }
+    .nizioleto__testo {
+      font-family: 'Stardos Stencil', Georgia, serif; font-weight: 400; color: #1c1b1a;
+      text-transform: uppercase; line-height: 0.95; white-space: nowrap; text-align: center;
+      font-size: 1.18em; letter-spacing: 0.04em;
+    }
+
+.t-plan .nizioleto{--nizioleto-max-w:160px}
+.t-plan-hours{margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-burgundy)}
+.t-plan--top .t-plan-hours{color:var(--t-gold)}
+.t-plan-price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:44px;line-height:1;margin-top:14px;white-space:nowrap}
+.t-plan-per{font-size:12.5px;font-weight:700;margin-top:4px}
+.t-plan-how{font-size:13.5px;line-height:1.45;margin-top:14px;padding-top:12px;border-top:1px solid var(--t-gold)}
+.t-plan--top .t-plan-how{border-top-color:rgba(200,169,110,.6)}
+.t-note{font-size:14px;line-height:1.7;color:var(--ink-soft);margin-top:18px;max-width:860px}
+.t-note a,.t-why a{color:var(--t-burgundy)}
+.t-addon{border:2px solid var(--t-burgundy);border-radius:16px;background:var(--t-white);padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.t-addon-tag{display:inline-block;background:var(--t-burgundy);color:var(--t-white);font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 11px;border-radius:99px;margin-bottom:8px}
+.t-addon h3{font-size:19px;font-weight:700;margin-bottom:4px}
+.t-addon p{font-size:15px;line-height:1.55;color:var(--ink)}
+.t-why{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);padding:26px 28px;margin-top:20px}
+@media (max-width:980px){.t-plans{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:26px}}
+@media (max-width:860px){.t-hero{grid-template-columns:1fr;padding:28px 24px}.t-body{grid-template-columns:1fr;padding:24px}.t-checks--2col{grid-template-columns:1fr}}
+@media (max-width:640px){.tel{padding-top:30px}.t-strip{grid-template-columns:1fr}.t-strip div+div{border-left:none;border-top:1px solid rgba(200,169,110,.35)}
+.t-plans{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;row-gap:24px}.t-plan{padding:24px 8px 18px}.t-plan .nizioleto{--nizioleto-max-w:140px}.t-plan-price{font-size:36px}
+.t-addon{flex-direction:column;align-items:flex-start;padding:22px}.t-why{padding:22px}.t-price-big{font-size:60px}}
+
+/* ===== Tariffe nello stile dei volantini ===== */
+.t-box{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:22px 22px}
+.t-intro{font-size:17px;line-height:1.7;color:var(--ink-soft);max-width:640px;margin:-10px 0 26px}
+.t-plans4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.t-plan4{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:26px 20px 20px;position:relative}
+.t-plan4--top{background:var(--t-burgundy);border-color:var(--t-burgundy);color:var(--t-white)}
+.t-plan4-name{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.05}
+.t-plan4-tgt{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-burgundy);margin-top:6px;min-height:2.8em}
+.t-plan4--top .t-plan4-tgt{color:var(--t-gold)}
+.t-plan4-price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:48px;line-height:1;margin-top:12px;font-variant-numeric:lining-nums}
+.t-plan4-per{font-size:12.5px;font-weight:700;margin:4px 0 16px;padding-bottom:14px;border-bottom:1px solid var(--t-gold)}
+.t-plan4--top .t-plan4-per{border-bottom-color:rgba(200,169,110,.6)}
+.t-checks--sm{gap:8px}
+.t-checks--sm li{font-size:14px;padding-left:28px}
+.t-checks--sm li::before{width:18px;height:18px;background-size:12px}
+.t-plan4--top .t-checks li{color:var(--t-white)}
+.t-plan4--top .t-checks li::before{background-color:var(--t-gold)}
+.t-checks li.no{color:#a9a9a2;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25)}
+.t-checks li.no::before{background:#e2e2dc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10h8' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.t-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.t-addon--box{display:block}
+.t-addon--box h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:24px;line-height:1.15;margin:4px 0 8px}
+.t-addon--box p{font-size:15px;line-height:1.65}
+.t-box--gold{border-left:4px solid var(--t-gold)}
+.t-box--gold h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:24px}
+.t-box--gold p{font-size:15px;line-height:1.65;color:var(--ink)}
+.t-spot h3{font-family:'DM Sans',sans-serif;font-size:17px;font-weight:700}
+.t-spot-price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.1;color:var(--t-burgundy);margin:6px 0 10px;font-variant-numeric:lining-nums}
+.t-spot-price span{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--ink-soft);margin-left:6px}
+.t-spot p{font-size:14.5px;line-height:1.6;color:var(--ink-soft)}
+.t-spot-foot{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px!important}
+.t-box--wide{grid-column:1 / -1}
+@media (max-width:980px){.t-plans4{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}}
+@media (max-width:640px){.t-plans4,.t-grid2{grid-template-columns:1fr}.t-plan4-tgt{min-height:0}}
+
+.t-price--link{display:block;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}.t-price--link:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.18)}
 </style>
 </head>
 <body>
@@ -150,129 +287,55 @@ footer a:hover{color:var(--ink)}
 </header>
 
 <main id="contenuto">
-<section class="page-hero">
-  <div class="wrap">
-    <span class="kicker">Tariffe</span>
-    <h1>Prezzi chiari, scritti prima.</h1>
-    <p>Tutti i prezzi sono IVA esclusa. Per i lavori più grandi scriviamo un preventivo su misura, con il materiale voce per voce.</p>
-  </div>
-</section>
-
+<div class="tel">
 <div class="wrap">
-  <div class="block">
-    <div class="priority-box" style="margin:0 0 48px"><h3>Nuovo: BeBo IT, il tuo IT manager part-time</h3><p>Un informatico vostro, senza assumerlo: giorni fissi in azienda e, quando serve, a portata di telefono. Cinque piani da 4 a 64 ore al mese, da <span class="num">€275</span>. <a href="bebo-it.html">Scopri BeBo IT →</a></p></div>
-<div class="label">Piani di assistenza continuativa</div>
-    <div class="plans">
-            <div class="plan">
-                <div class="plan-name">Base</div>
-                <div class="plan-target">Piccola attività, 1 sede</div>
-                <div class="plan-price">€49</div>
-                <div class="plan-price-note">/mese · IVA esclusa</div>
-                <ul class="plan-features">
-                    <li>Monitoraggio della rete h24</li>
-                    <li>Avviso immediato se la linea cade</li>
-                    <li>1 ora al mese di intervento da remoto</li>
-                    <li>Supporto WhatsApp (orario lavorativo)</li>
-                    <li>Ore extra a €57/ora (−5%)</li>
-                    <li class="no">Intervento in sede incluso</li>
-                    <li class="no">Report mensile</li>
-                </ul>
-            </div>
-            <div class="plan featured">
-                <div class="plan-badge">Consigliato</div>
-                <div class="plan-name">Standard</div>
-                <div class="plan-target">Studio, ufficio, piccolo hotel</div>
-                <div class="plan-price">€129</div>
-                <div class="plan-price-note">/mese · IVA esclusa</div>
-                <ul class="plan-features">
-                    <li>Monitoraggio della rete h24</li>
-                    <li>Avvisi in tempo reale su tutti gli apparati</li>
-                    <li>2 ore al mese di intervento da remoto</li>
-                    <li>1 ora al mese di intervento in sede</li>
-                    <li>Report mensile sullo stato della rete</li>
-                    <li>Copia di sicurezza delle configurazioni</li>
-                    <li>Ore extra a €54/ora (−10%)</li>
-                </ul>
-            </div>
-            <div class="plan">
-                <div class="plan-name">Premium</div>
-                <div class="plan-target">Hotel, multi-sede, priorità alta</div>
-                <div class="plan-price">€199</div>
-                <div class="plan-price-note">/mese · IVA esclusa</div>
-                <ul class="plan-features">
-                    <li>Monitoraggio della rete h24</li>
-                    <li>Avvisi in tempo reale + escalation automatica</li>
-                    <li>3 ore al mese di intervento da remoto</li>
-                    <li>2 ore al mese di intervento in sede</li>
-                    <li>Report mensile + priorità di risposta alta</li>
-                    <li>Monitoraggio di registratore e telecamere</li>
-                    <li>Ore extra a €51/ora (−15%)</li>
-                </ul>
-            </div>
-            <div class="plan">
-                <div class="plan-name">Gold</div>
-                <div class="plan-target">Strutture complesse, massima copertura</div>
-                <div class="plan-price">€399</div>
-                <div class="plan-price-note">/mese · IVA esclusa</div>
-                <ul class="plan-features">
-                    <li>Monitoraggio h24 completo: rete, telecamere e registratore</li>
-                    <li>5 ore al mese di intervento da remoto</li>
-                    <li>5 ore al mese di intervento in sede</li>
-                    <li>Supporto weekend e festivi incluso</li>
-                    <li>Report mensile + referente tecnico dedicato</li>
-                    <li>Aggiornamenti firmware inclusi</li>
-                    <li>Ore extra a €48/ora (−20%)</li>
-                </ul>
-            </div>
-        </div>
-        <p class="plans-note">Tutti i piani hanno durata 12 mesi con rinnovo automatico. Disdetta con 30 giorni di preavviso. Ore extra oltre quelle incluse: tariffa unica di manodopera tecnica €60/ora, con lo sconto riservato al piano — −5% Base, −10% Standard, −15% Premium, −20% Gold. Piani personalizzati disponibili su richiesta. Pagamento preferenziale tramite addebito ricorrente automatico (SEPA Direct Debit o carta).</p>
+<div class="t-top"><span class="t-pill-ink">Tariffe</span><span class="t-tag">Prezzi IVA esclusa</span></div>
+<h1 class="t-lead">Prezzi chiari, scritti prima.</h1>
+<p class="t-intro">Tutti i prezzi sono IVA esclusa. Per i lavori più grandi scriviamo un preventivo su misura, con il materiale voce per voce.</p>
 
-        <div class="priority-box multi-box">
-            <h3>Più sedi? Un contratto solo</h3>
-            <p>Scegli il piano per la sede principale e aggiungi le altre a <strong>€29 al mese</strong> ciascuna, IVA esclusa: ogni sede è controllata giorno e notte come la principale, le ore incluse valgono in tutte le sedi, e ricevi una sola fattura e un solo report.</p>
-        </div>
-
-        <div class="priority-box">
-            <h3>Precedenza sulle emergenze</h3>
-            <p>Quando arrivano più richieste urgenti nello stesso momento, chi ha un piano di assistenza attivo viene servito per primo; gli interventi occasionali si accodano. È il motivo principale per cui conviene un contratto: non è solo il monitoraggio, è sapere di essere in cima alla lista il giorno in cui serve davvero.</p>
-        </div>
-  </div>
-
-  <div class="block">
-    <div class="label">Interventi e impianti</div>
-    <div class="spot-grid">
-            <div class="spot-card">
-                <h3>Manodopera tecnica</h3>
-                <div class="spot-price">€60<span style="font-size:14px;color:var(--ink-soft); margin-left:6px;">/ora · tariffa unica</span></div>
-                <p>Posa, cablaggio, montaggio, configurazione, ricerca guasti.</p>
-                <p style="margin-top:14px;padding-top:10px;border-top:1px solid var(--line);font-size:11px;">Minimo fatturabile: 1 ora · trasferta inclusa nel raggio di Venezia.</p>
-            </div>
-            <div class="spot-card">
-                <h3>Consulenza e AI in sede</h3>
-                <div class="spot-price">€75<span style="font-size:14px;color:var(--ink-soft); margin-left:6px;">/ora</span></div>
-                <p>Progetti su misura, anche di intelligenza artificiale che lavora in azienda senza far uscire i dati.</p>
-                <p style="margin-top:14px;padding-top:10px;border-top:1px solid var(--line);font-size:11px;">Linea di servizio distinta dalla manodopera tecnica.</p>
-            </div>
-            <div class="spot-card">
-                <h3>Telefonia, linee e citofoni</h3>
-                <div class="spot-price">Su preventivo</div>
-                <p>Linee in fibra con la riserva 4G, attivate da noi; centralino, risponditore, cordless e citofono che squilla sul telefono. Dipende da linee, interni e punti di chiamata.</p>
-            </div>
-            <div class="spot-card">
-                <h3>Installazione telecamere</h3>
-                <div class="spot-price">Su preventivo</div>
-                <p>Telecamere, installazione, configurazione del registratore e documentazione GDPR inclusa. Dipende da numero di telecamere e complessità.</p>
-            </div>
-            <div class="spot-card" style="grid-column:1 / -1">
-                <h3>Rete Wi-Fi completa</h3>
-                <div class="spot-price">Su preventivo</div>
-                <p>Progettazione, fornitura hardware e installazione di rete Wi-Fi per ufficio o attività. Include sopralluogo gratuito.</p>
-            </div>
-        </div>
-    <p class="spot-note">Il sopralluogo conoscitivo è sempre gratuito e senza impegno. Ogni preventivo è scritto, con il materiale voce per voce.</p>
-  </div>
+<div class="t-card">
+<div class="t-hero">
+<div>
+<div class="t-badge">Nuovo · BeBo IT</div>
+<h2 class="t-title">Il tuo IT manager, <span style="white-space:nowrap">part-time</span></h2>
+<p class="t-desc">Un informatico vostro, senza assumerlo: giorni fissi in azienda e, quando serve, a portata di telefono. Cinque piani, da 4 a 64 ore al mese.</p>
+<div class="t-ctas"><a class="t-btn t-btn-light" href="bebo-it.html">Scopri BeBo IT →</a></div>
+</div>
+<a class="t-price t-price--link" href="bebo-it.html">
+<div class="t-price-lbl">BeBo IT · A partire da</div>
+<div class="t-price-big">€ 275</div>
+<div class="t-price-per">al mese · 4 ore incluse</div>
+<div class="t-price-alt">Contratto di 12 mesi</div>
+</a>
+</div>
+<div class="t-strip">
+<div><b>Preventivo scritto</b><span>Il materiale voce per voce</span></div>
+<div><b>Sopralluogo</b><span>Gratuito e senza impegno</span></div>
+<div><b>Tutto documentato</b><span>Chi viene dopo sa dove mettere le mani</span></div>
+</div>
 </div>
 
+<div class="t-block">
+<div class="t-plans-head"><div class="t-sec-head">Piani di assistenza continuativa</div><div class="t-plans-sub">Per l'impianto: rete, telecamere, citofoni</div></div>
+<div class="t-plans4">
+<div class="t-plan4"><div class="t-plan4-name">Base</div><div class="t-plan4-tgt">Piccola attività, 1 sede</div><div class="t-plan4-price">€ 49</div><div class="t-plan4-per">al mese · IVA esclusa</div><ul class="t-checks t-checks--sm"><li>Monitoraggio della rete h24</li><li>Avviso immediato se la linea cade</li><li>1 ora al mese di intervento da remoto</li><li>Supporto WhatsApp (orario lavorativo)</li><li>Ore extra a €57/ora (−5%)</li><li class="no">Intervento in sede incluso</li><li class="no">Report mensile</li></ul></div><div class="t-plan4 t-plan4--top"><div class="t-flag">Consigliato</div><div class="t-plan4-name">Standard</div><div class="t-plan4-tgt">Studio, ufficio, piccolo hotel</div><div class="t-plan4-price">€ 129</div><div class="t-plan4-per">al mese · IVA esclusa</div><ul class="t-checks t-checks--sm"><li>Monitoraggio della rete h24</li><li>Avvisi in tempo reale su tutti gli apparati</li><li>2 ore al mese di intervento da remoto</li><li>1 ora al mese di intervento in sede</li><li>Report mensile sullo stato della rete</li><li>Copia di sicurezza delle configurazioni</li><li>Ore extra a €54/ora (−10%)</li></ul></div><div class="t-plan4"><div class="t-plan4-name">Premium</div><div class="t-plan4-tgt">Hotel, multi-sede, priorità alta</div><div class="t-plan4-price">€ 199</div><div class="t-plan4-per">al mese · IVA esclusa</div><ul class="t-checks t-checks--sm"><li>Monitoraggio della rete h24</li><li>Avvisi in tempo reale + escalation automatica</li><li>3 ore al mese di intervento da remoto</li><li>2 ore al mese di intervento in sede</li><li>Report mensile + priorità di risposta alta</li><li>Monitoraggio di registratore e telecamere</li><li>Ore extra a €51/ora (−15%)</li></ul></div><div class="t-plan4"><div class="t-plan4-name">Gold</div><div class="t-plan4-tgt">Strutture complesse, massima copertura</div><div class="t-plan4-price">€ 399</div><div class="t-plan4-per">al mese · IVA esclusa</div><ul class="t-checks t-checks--sm"><li>Monitoraggio h24 completo: rete, telecamere e registratore</li><li>5 ore al mese di intervento da remoto</li><li>5 ore al mese di intervento in sede</li><li>Supporto weekend e festivi incluso</li><li>Report mensile + referente tecnico dedicato</li><li>Aggiornamenti firmware inclusi</li><li>Ore extra a €48/ora (−20%)</li></ul></div>
+</div>
+<p class="t-note">Tutti i piani hanno durata 12 mesi con rinnovo automatico. Disdetta con 30 giorni di preavviso. Ore extra oltre quelle incluse: tariffa unica di manodopera tecnica €60/ora, con lo sconto riservato al piano — −5% Base, −10% Standard, −15% Premium, −20% Gold. Piani personalizzati disponibili su richiesta. Pagamento preferenziale tramite addebito ricorrente automatico (SEPA Direct Debit o carta).</p>
+<div class="t-grid2">
+<div class="t-addon t-addon--box"><div class="t-addon-tag">Più sedi</div><h3>Più sedi? Un contratto solo</h3><p>Scegli il piano per la sede principale e aggiungi le altre a <strong>€29 al mese</strong> ciascuna, IVA esclusa: ogni sede è controllata giorno e notte come la principale, le ore incluse valgono in tutte le sedi, e ricevi una sola fattura e un solo report.</p></div>
+<div class="t-box t-box--gold"><h3>Precedenza sulle emergenze</h3><p>Quando arrivano più richieste urgenti nello stesso momento, chi ha un piano di assistenza attivo viene servito per primo; gli interventi occasionali si accodano. È il motivo principale per cui conviene un contratto: non è solo il monitoraggio, è sapere di essere in cima alla lista il giorno in cui serve davvero.</p></div>
+</div>
+</div>
+
+<div class="t-block">
+<div class="t-plans-head"><div class="t-sec-head">Interventi e impianti</div><div class="t-plans-sub">A ore o su preventivo</div></div>
+<div class="t-grid2" style="margin-top:0">
+<div class="t-box t-spot"><h3>Manodopera tecnica</h3><div class="t-spot-price">€ 60<span>/ora · tariffa unica</span></div><p>Posa, cablaggio, montaggio, configurazione, ricerca guasti.</p><p class="t-spot-foot">Minimo fatturabile: 1 ora · trasferta inclusa nel raggio di Venezia.</p></div><div class="t-box t-spot"><h3>Consulenza e AI in sede</h3><div class="t-spot-price">€ 75<span>/ora</span></div><p>Progetti su misura, anche di intelligenza artificiale che lavora in azienda senza far uscire i dati.</p><p class="t-spot-foot">Linea di servizio distinta dalla manodopera tecnica.</p></div><div class="t-box t-spot"><h3>Telefonia, linee e citofoni</h3><div class="t-spot-price">Su preventivo</div><p>Linee in fibra con la riserva 4G, attivate da noi; centralino, risponditore, cordless e citofono che squilla sul telefono. Dipende da linee, interni e punti di chiamata.</p></div><div class="t-box t-spot"><h3>Installazione telecamere</h3><div class="t-spot-price">Su preventivo</div><p>Telecamere, installazione, configurazione del registratore e documentazione GDPR inclusa. Dipende da numero di telecamere e complessità.</p></div><div class="t-box t-spot t-box--wide"><h3>Rete Wi-Fi completa</h3><div class="t-spot-price">Su preventivo</div><p>Progettazione, fornitura hardware e installazione di rete Wi-Fi per ufficio o attività. Include sopralluogo gratuito.</p></div>
+</div>
+<p class="t-note">Il sopralluogo conoscitivo è sempre gratuito e senza impegno. Ogni preventivo è scritto, con il materiale voce per voce.</p>
+</div>
+</div>
+</div>
 <section class="contact" id="contatti">
   <div class="wrap">
     <div>
