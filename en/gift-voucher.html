@@ -316,7 +316,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
             <li>PDF voucher and invoice (in Italian) by email, right after payment</li>
           </ul>
           <button class="btn pay" type="submit" id="paga">Go to payment · €70</button>
-          <p class="small">You pay on PayPal's website: your payment details never pass through us. Orders until 23 December.</p>
+          <p class="small">You pay on PayPal's website: your payment details never pass through us. Orders until 26 December.</p>
         </aside>
       </div>
     </form>
@@ -345,7 +345,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
       <dt>Not included</dt><dd>Materials and extra hours. The voucher cannot be exchanged for cash.</dd>
       <dt>Payment and invoice</dt><dd>With PayPal or a card, on PayPal's website. The invoice is issued on payment, in the buyer's name, and arrives by email together with the PDF voucher.</dd>
       <dt>Withdrawal</dt><dd>Within 14 days of purchase you can cancel it by writing to <a href="mailto:info@be-bo.it">info@be-bo.it</a>: if the voucher has not been used, we refund everything.</dd>
-      <dt>Orders</dt><dd>Until 23 December 2026.</dd>
+      <dt>Orders</dt><dd>Until 26 December 2026.</dd>
     </dl>
   </div>
 </section>
@@ -362,7 +362,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
 </footer>
 <script>(function () {
   'use strict';
-  var CHIUSURA = new Date('2026-12-24T00:00:00+01:00'); // da qui gli ordini di Natale sono chiusi
+  var CHIUSURA = new Date('2026-12-27T00:00:00+01:00'); // da qui gli ordini di Natale sono chiusi
   // prezzi IVA inclusa e imponibile (boss, 09/12/2026): li decide il server, qui si mostrano soltanto
   var PREZZI = { 1: [70, '57.38'], 2: [130, '106.56'], 3: [190, '155.74'], 4: [250, '204.92'],
     5: [310, '254.10'], 6: [370, '303.28'], 7: [430, '352.46'], 8: [488, '400.00'] };
@@ -570,7 +570,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
       ' as a PDF, ready to give, together with the invoice. If you can’t see it, check your spam folder or write to ' + mail + '.');
     f.hidden = true;
   } else if (new Date() >= CHIUSURA || errore === 'chiuso') {
-    avviso('', 'Orders closed', 'Christmas voucher orders closed on 23 December. For a gift voucher, write to ' + mail + '.');
+    avviso('', 'Orders closed', 'Christmas voucher orders closed on 26 December. For a gift voucher, write to ' + mail + '.');
     f.hidden = true;
   } else if (esito === 'annullato') {
     avviso('', 'Payment cancelled', 'The voucher was not purchased and you have not been charged. If you like, try again below.');
