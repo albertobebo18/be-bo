@@ -315,7 +315,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
             <li>Buono in PDF e fattura per mail, subito dopo il pagamento</li>
           </ul>
           <button class="btn pay" type="submit" id="paga">Vai al pagamento · €70</button>
-          <p class="small">Paghi sul sito di PayPal: i dati di pagamento non passano da noi. Ordini fino al 23 dicembre.</p>
+          <p class="small">Paghi sul sito di PayPal: i dati di pagamento non passano da noi. Ordini fino al 26 dicembre.</p>
         </aside>
       </div>
     </form>
@@ -344,7 +344,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
       <dt>A parte</dt><dd>Il materiale e le ore in più. Il buono non si converte in denaro.</dd>
       <dt>Pagamento e fattura</dt><dd>Con PayPal o con la carta, sul sito di PayPal. La fattura è emessa al pagamento, intestata a chi compra, e arriva per mail insieme al buono in PDF.</dd>
       <dt>Recesso</dt><dd>Entro 14 giorni dall’acquisto puoi annullarlo scrivendo a <a href="mailto:info@be-bo.it">info@be-bo.it</a>: se il buono non è stato usato, ti rimborsiamo tutto.</dd>
-      <dt>Ordini</dt><dd>Fino al 23 dicembre 2026.</dd>
+      <dt>Ordini</dt><dd>Fino al 26 dicembre 2026.</dd>
     </dl>
   </div>
 </section>
@@ -361,7 +361,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
 </footer>
 <script>(function () {
   'use strict';
-  var CHIUSURA = new Date('2026-12-24T00:00:00+01:00'); // da qui gli ordini di Natale sono chiusi
+  var CHIUSURA = new Date('2026-12-27T00:00:00+01:00'); // da qui gli ordini di Natale sono chiusi
   // prezzi IVA inclusa e imponibile (boss, 09/12/2026): li decide il server, qui si mostrano soltanto
   var PREZZI = { 1: [70, '57,38'], 2: [130, '106,56'], 3: [190, '155,74'], 4: [250, '204,92'],
     5: [310, '254,10'], 6: [370, '303,28'], 7: [430, '352,46'], 8: [488, '400,00'] };
@@ -569,7 +569,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
       ' in PDF, pronto da regalare, con la fattura. Se non lo vedi, guarda nello spam o scrivi a ' + mail + '.');
     f.hidden = true;
   } else if (new Date() >= CHIUSURA || errore === 'chiuso') {
-    avviso('', 'Ordini chiusi', 'Gli ordini dei buoni di Natale si sono chiusi il 23 dicembre. Per un buono regalo scrivi a ' + mail + '.');
+    avviso('', 'Ordini chiusi', 'Gli ordini dei buoni di Natale si sono chiusi il 26 dicembre. Per un buono regalo scrivi a ' + mail + '.');
     f.hidden = true;
   } else if (esito === 'annullato') {
     avviso('', 'Pagamento annullato', 'Il buono non è stato acquistato e non ti è stato addebitato nulla. Se vuoi, riprova qui sotto.');
