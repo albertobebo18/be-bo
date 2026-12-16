@@ -239,6 +239,9 @@ footer a:hover{color:var(--ink)}
 @media (max-width:760px){.nav-links{gap:18px}.nav-links a{white-space:nowrap;flex-shrink:0}}
 
 /* pagina Fibra (15/12/2026): una fibra e una garanzia */
+/* logo BeBoCom in testa (boss, 16/12/2026 alle 10:01: «ok subito»): il file è Marketing/Brand/Logo/bebocom-logo.svg */
+.f-top{gap:18px;margin-bottom:18px}
+.f-logo{display:block;height:58px;width:auto}
 .f-incl{margin-top:18px;padding:14px 18px}
 .f-steps{list-style:none;counter-reset:f;display:flex;flex-direction:column;gap:12px}
 .f-steps li{counter-increment:f;position:relative;padding-left:36px;font-size:15px;line-height:1.45;color:var(--ink);min-height:24px}
@@ -258,7 +261,7 @@ footer a:hover{color:var(--ink)}
 .f-box{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);padding:22px 24px}
 .f-box .t-bill{background:none;padding:0}
 @media (max-width:860px){.f-sum{grid-template-columns:minmax(0,1fr);max-width:440px;margin:0 auto}.f-op{height:46px;font-size:42px}.f-extra{grid-template-columns:1fr}}
-@media (max-width:640px){.f-sum .t-plan{padding:24px 16px 20px}.f-box{padding:20px}.f-rule{margin-top:-4px}}
+@media (max-width:640px){.f-logo{height:42px}.f-top{gap:12px}.f-sum .t-plan{padding:24px 16px 20px}.f-box{padding:20px}.f-rule{margin-top:-4px}}
 
 /* lingua */
 .nav .lang{flex:none;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:7px 11px;line-height:1;margin-right:-24px}
@@ -287,7 +290,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
 <main id="contenuto">
 <div class="tel fib">
 <div class="wrap">
-<div class="t-top"><span class="t-pill-ink">BeBoCom</span><span class="t-tag">Fibra e telefono per le aziende</span></div>
+<div class="t-top f-top"><img class="f-logo" src="bebocom-logo.svg" alt="BeBoCom" width="568" height="120"><span class="t-tag">Fibra e telefono per le aziende</span></div>
 <h1 class="t-lead">Quando la fibra si ferma, chi chiami?</h1>
 
 <div class="t-card">
