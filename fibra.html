@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fibra per le aziende — BeBoCom · BeBo, Venezia</title>
-<meta name="description" content="Fibra e telefono per le aziende di Venezia, con un solo contratto, una sola fattura e una persona da chiamare. Rio da €60 al mese, Canale con la garanzia da €75, IVA esclusa.">
-<meta property="og:title" content="BeBoCom — fibra e telefono per le aziende">
-<meta property="og:description" content="Fibra e telefono per le aziende di Venezia, con un solo contratto, una sola fattura e una persona da chiamare. Rio da €60 al mese, Canale con la garanzia da €75, IVA esclusa.">
+<title>Fibra per la casa e per le aziende — BeBoCom · BeBo, Venezia</title>
+<meta name="description" content="Fibra e telefono a Venezia, per la casa e per le aziende, con un solo contratto e una persona da chiamare. Ghebo, solo per privati, € 48 al mese IVA inclusa; Rio da € 60 e Canale da € 75 al mese + IVA per le aziende.">
+<meta property="og:title" content="BeBoCom — fibra e telefono, per la casa e per le aziende">
+<meta property="og:description" content="Fibra e telefono a Venezia, per la casa e per le aziende, con un solo contratto e una persona da chiamare. Ghebo, solo per privati, € 48 al mese IVA inclusa; Rio da € 60 e Canale da € 75 al mese + IVA per le aziende.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta name="theme-color" content="#1a1f2e">
@@ -238,30 +238,62 @@ footer a:hover{color:var(--ink)}
 /* menu con BeBo IT: su telefono le voci restano su una riga e la fila scorre */
 @media (max-width:760px){.nav-links{gap:18px}.nav-links a{white-space:nowrap;flex-shrink:0}}
 
-/* pagina Fibra (15/12/2026): una fibra e una garanzia */
-/* logo BeBoCom in testa (boss, 16/12/2026 alle 10:01: «ok subito»): il file è Marketing/Brand/Logo/bebocom-logo.svg */
+/* pagina Fibra, versione del 17/12/2026: le tre offerte in fila (Ghebo, Rio, Canale) e sotto le spiegazioni, una per volta */
+/* logo BeBoCom in testa (boss, 16/12/2026): il file è Marketing/Brand/Logo/bebocom-logo.svg */
 .f-top{gap:18px;margin-bottom:18px}
 .f-logo{display:block;height:58px;width:auto}
-.f-incl{margin-top:18px;padding:14px 18px}
-.f-steps{list-style:none;counter-reset:f;display:flex;flex-direction:column;gap:12px}
-.f-steps li{counter-increment:f;position:relative;padding-left:36px;font-size:15px;line-height:1.45;color:var(--ink);min-height:24px}
-.f-steps li::before{content:counter(f);position:absolute;left:0;top:-1px;width:24px;height:24px;border-radius:50%;background:var(--t-burgundy);color:var(--t-white);font-size:12.5px;font-weight:700;line-height:24px;text-align:center;font-variant-numeric:lining-nums}
-.f-rule{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(21px,2.4vw,26px);line-height:1.25;color:var(--ink);max-width:44ch;margin:-6px 0 24px}
-.f-rule b{color:var(--t-burgundy);font-weight:700}
-.f-sum{display:grid;grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr) 46px minmax(0,1fr);align-items:stretch}
-.f-sum .t-plan{padding:28px 18px 22px}
-.f-op{display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:48px;line-height:1;color:var(--t-burgundy)}
-.f-gar{border:2px dashed var(--t-burgundy)}
-.f-gar-tag{display:inline-block;background:var(--t-burgundy);color:var(--t-white);font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;border-radius:99px;margin-top:4px}
+.f-intro{font-size:17px;line-height:1.6;color:var(--ink);max-width:62ch;margin:-8px 0 20px}
+.f-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.t-btn-outline{border:1.5px solid var(--t-burgundy);color:var(--t-burgundy);background:var(--t-white)}
+.f-offerte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.f-off{background:var(--t-white);border:1px solid var(--t-gold);border-radius:18px;padding:22px 20px 24px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.f-off--casa{background:#fbf3e4}
+.f-off--top{background:var(--t-burgundy);border-color:var(--t-burgundy);color:var(--t-white)}
+.f-chi{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--t-gold-dark);margin-bottom:12px}
+.f-off--top .f-chi{color:var(--t-gold)}
+.f-solo-tag{display:inline-block;margin:-5px 0 10px;padding:4px 12px;border-radius:99px;background:var(--t-burgundy);color:var(--t-white);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.5}
+.f-solo{margin-top:auto;padding-top:16px;font-size:13.5px;font-weight:600;line-height:1.45;color:var(--t-burgundy)}
+.f-box .t-bill+p{margin-top:10px}
+.f-solo span{display:block}
+.f-solo span+span{margin-top:6px}
+.f-punti{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+.f-punti li{position:relative;padding-left:20px;font-size:15px;line-height:1.55;color:var(--ink)}
+.f-punti b{font-weight:700;color:var(--ink)}
+.f-punti li::before{content:"";position:absolute;left:3px;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--t-gold)}
+.f-txt>.f-sub{margin-top:18px}
+.f-txt>.f-sub:first-child{margin-top:2px}
+.f-sotto{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:21px;line-height:1.15;margin-top:12px}
+.f-prezzo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:52px;line-height:1;margin-top:12px;white-space:nowrap;font-variant-numeric:lining-nums}
 .f-da{font-family:'DM Sans',system-ui,sans-serif;font-size:15px;font-weight:700;letter-spacing:.02em;margin-right:7px;vertical-align:.6em}
-.f-list{text-align:left;margin-top:14px;padding-top:14px;border-top:1px solid var(--t-gold);gap:8px}
-.f-list li{font-size:14px;padding-left:27px}
+.f-per{font-size:13.5px;font-weight:600;margin-top:4px}
+.f-iva{display:inline-block;margin-top:10px;padding:6px 14px;border-radius:99px;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--t-white)}
+.f-iva--in{background:var(--t-gold);color:var(--ink)}
+.f-off--top .f-iva{background:var(--t-white);color:var(--t-burgundy)}
+.f-netto{font-size:12.5px;color:var(--t-gold-dark);margin-top:6px;font-weight:600}
+.f-come{font-size:14px;font-weight:700;margin-top:18px;align-self:flex-start}
+.f-list{text-align:left;margin-top:16px;padding-top:16px;border-top:1px solid var(--t-gold);gap:9px;align-self:stretch}
+.f-come+.f-list{margin-top:8px;padding-top:0;border-top:none}
+.f-off--top .f-come{border-top:1px solid rgba(255,255,255,.35);padding-top:14px;align-self:stretch;text-align:left}
+.f-list li{font-size:14.5px;padding-left:27px}
 .f-list li::before{width:18px;height:18px;background-size:12px}
-.f-extra{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
-.f-box{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);padding:22px 24px}
+.f-off--top .t-checks li{color:var(--t-white)}
+.f-off--top .t-checks li::before{background-color:var(--t-gold)}
+.f-perchi{margin-top:auto;padding-top:16px;font-size:13.5px;font-weight:600;line-height:1.45;color:var(--t-gold)}
+.f-spieg{display:flex;flex-direction:column;gap:14px}
+.f-box{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);padding:22px 26px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:8px 28px;align-items:start}
+.f-txt{max-width:70ch}
+.f-h{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:23px;line-height:1.15;color:var(--t-burgundy);margin-bottom:10px}
+.f-box p{font-size:15px;line-height:1.6;color:var(--ink)}
+.f-box p+p{margin-top:10px}
+.f-box a{color:var(--t-burgundy);font-weight:700;text-decoration:none;white-space:nowrap}
+.f-sub{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--t-gold-dark);margin:14px 0 8px}
+.f-txt>.f-sub:first-child{margin-top:2px}
 .f-box .t-bill{background:none;padding:0}
-@media (max-width:860px){.f-sum{grid-template-columns:minmax(0,1fr);max-width:440px;margin:0 auto}.f-op{height:46px;font-size:42px}.f-extra{grid-template-columns:1fr}}
-@media (max-width:640px){.f-logo{height:42px}.f-top{gap:12px}.f-sum .t-plan{padding:24px 16px 20px}.f-box{padding:20px}.f-rule{margin-top:-4px}}
+.f-paesi{margin-top:12px;border-top:1px solid var(--t-gold);padding-top:10px}
+.f-paesi summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--t-burgundy)}
+.f-paesi p{margin-top:8px;font-size:14px}
+@media (max-width:900px){.f-offerte{grid-template-columns:minmax(0,1fr);max-width:460px;margin:0 auto}.f-box{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.f-logo{height:42px}.f-top{gap:12px}.f-intro{font-size:16px}.f-prezzo{font-size:46px}.f-box{padding:20px}.f-h{font-size:21px}}
 
 /* lingua */
 .nav .lang{flex:none;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:7px 11px;line-height:1;margin-right:-24px}
@@ -290,72 +322,104 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
 <main id="contenuto">
 <div class="tel fib">
 <div class="wrap">
-<div class="t-top f-top"><img class="f-logo" src="bebocom-logo.svg" alt="BeBoCom" width="568" height="120"><span class="t-tag">Fibra e telefono per le aziende</span></div>
+<div class="t-top f-top"><img class="f-logo" src="bebocom-logo.svg" alt="BeBoCom" width="568" height="120"><span class="t-tag">Fibra e telefono, per la casa e per le aziende</span></div>
 <h1 class="t-lead">Quando la fibra si ferma, chi chiami?</h1>
+<p class="f-intro">Con BeBoCom chiami noi.<br>Portiamo la fibra a casa e in azienda e la seguiamo di persona.<br>Un solo contratto, una sola fattura, una persona da chiamare.</p>
+<div class="f-ctas"><a class="t-btn t-btn-red" href="https://wa.me/393515008464?text=Ciao%2C%20vorrei%20verificare%20la%20copertura%20della%20fibra." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.51-3.92-4.65-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.56.79 1.93.86 2.07.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.57.16.27.71 1.18 1.53 1.91 1.05.94 1.94 1.23 2.22 1.37.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33z"/></svg>Verifica la copertura</a><a class="t-btn t-btn-outline" href="tel:+390410980245">Chiama</a></div>
 
-<div class="t-card">
-<div class="t-hero">
-<div>
-<div class="t-badge">Per uffici, negozi, ristoranti e hotel</div>
-<h2 class="t-title">Con BeBoCom chiami noi: fibra e telefono, seguiti di persona</h2>
-<p class="t-desc">Portiamo in azienda la fibra e il telefono, e li seguiamo noi di persona: un solo contratto, una sola fattura, una persona da chiamare. Il router è nuovo, configurato e controllato da noi.</p>
-<div class="t-ctas"><a class="t-btn t-btn-light" href="https://wa.me/393515008464?text=Ciao%2C%20vorrei%20verificare%20la%20copertura%20della%20fibra." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.51-3.92-4.65-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.56.79 1.93.86 2.07.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.57.16.27.71 1.18 1.53 1.91 1.05.94 1.94 1.23 2.22 1.37.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33z"/></svg>Verifica la copertura</a><a class="t-btn t-btn-line" href="tel:+390410980245">Chiama</a></div>
-</div>
-<div class="t-price">
-<div class="t-price-lbl">Rio, la fibra · A partire da</div>
-<div class="t-price-big">€ 60</div>
-<div class="t-price-per">al mese · fino a 1 Giga</div>
-<div class="t-price-alt">Con la garanzia, Canale: da € 75</div>
-</div>
-</div>
-<div class="t-strip">
-<div><b>Un contratto</b><span>Una fattura, una persona da chiamare</span></div>
-<div><b>Router nuovo</b><span>Configurato e controllato da noi</span></div>
-<div><b>Telefoni accesi</b><span>Anche il giorno del passaggio</span></div>
-</div>
-<div class="t-body">
-<div>
-<div class="t-sec-head">Con BeBoCom</div>
-<ul class="t-checks"><li>Fibra fino a 1 Giga, col router nuovo configurato e controllato da noi</li><li>Un numero di telefono e 60 minuti di chiamate al mese verso fissi e cellulari italiani, compresi</li><li>Un solo contratto e una sola fattura, per fibra e telefono</li><li>Una persona da chiamare, che conosce la vostra rete</li></ul>
-</div>
-<div>
-<div class="t-sec-head">Il passaggio · A cura nostra</div>
-<ol class="f-steps"><li>Verifichiamo la copertura e vi prepariamo un’offerta su misura</li><li>Attiviamo la fibra nuova e installiamo il router</li><li>Solo dopo spostiamo i numeri: i telefoni non restano muti</li></ol>
-<div class="t-bill f-incl"><div><span>Il nostro lavoro per il passaggio</span><b>compreso</b></div></div>
-</div>
-</div>
+<div class="f-offerte">
+<article class="f-off f-off--casa">
+<div class="f-solo-tag">Solo per privati</div>
+<div class="nizioleto"><div class="nizioleto__cornice"><span class="nizioleto__testo">Ghebo</span></div></div>
+<div class="f-sotto">La fibra per la casa</div>
+<div class="f-prezzo">€ 48</div>
+<div class="f-per">al mese</div>
+<div class="f-iva f-iva--in">IVA inclusa</div>
+<div class="f-netto">€ 39,34 + IVA</div>
+<ul class="t-checks f-list"><li>Fibra fino a 1 Giga</li><li>Solo internet, senza numero di telefono</li><li>Il tuo router, oppure il nostro nuovo, già configurato</li><li>Contratto di 12 mesi</li></ul>
+<div class="f-solo"><span>Ghebo è solo per la casa.</span><span>Il contratto è intestato a una persona, non a un’azienda o a una partita IVA.</span><span>Per le aziende ci sono Rio e Canale.</span></div>
+</article>
+<article class="f-off">
+<div class="f-chi">Per le aziende</div>
+<div class="nizioleto"><div class="nizioleto__cornice"><span class="nizioleto__testo">Rio</span></div></div>
+<div class="f-sotto">La fibra per le aziende</div>
+<div class="f-prezzo"><span class="f-da">da</span>€ 60</div>
+<div class="f-per">al mese</div>
+<div class="f-iva">IVA esclusa</div>
+<ul class="t-checks f-list"><li>Fibra fino a 1 Giga</li><li>Un numero e 60 minuti di chiamate al mese</li><li>Router nuovo, configurato e controllato da noi</li><li>Contratto di 24 mesi</li></ul>
+</article>
+<article class="f-off f-off--top">
+<div class="f-chi">Per le aziende</div>
+<div class="nizioleto"><div class="nizioleto__cornice"><span class="nizioleto__testo">Canale</span></div></div>
+<div class="f-sotto">La fibra garantita</div>
+<div class="f-prezzo"><span class="f-da">da</span>€ 75</div>
+<div class="f-per">al mese</div>
+<div class="f-iva">IVA esclusa</div>
+<div class="f-come">È Rio con la garanzia:</div>
+<ul class="t-checks f-list"><li>Banda minima garantita</li><li>Qualità delle telefonate garantita</li><li>IP fisso</li></ul>
+<div class="f-perchi">Per chi ha un centralino, le telecamere o più sedi collegate</div>
+</article>
 </div>
 
 <div class="t-block">
-<div class="t-plans-head"><div class="t-sec-head">Le tariffe · Al mese, IVA esclusa</div><div class="t-plans-sub">Contratto di 24 mesi</div></div>
-<p class="f-rule">Una fibra e una garanzia, non due fibre con due prezzi: <b>Canale è Rio con la garanzia.</b> La sceglie chi ha un centralino, le telecamere o più sedi collegate.</p>
-<div class="f-sum">
-<div class="t-plan"><div class="nizioleto"><div class="nizioleto__cornice"><span class="nizioleto__testo">Rio</span></div></div><div class="t-plan-hours">La fibra</div><div class="t-plan-price"><span class="f-da">da</span>€ 60</div><div class="t-plan-per">al mese</div><div class="t-plan-how">Fino a 1 Giga, con un numero di telefono e 60 minuti di chiamate al mese compresi</div></div>
-<div class="f-op" aria-hidden="true">+</div>
-<div class="t-plan f-gar"><div class="f-gar-tag">La garanzia</div><div class="t-plan-hours">Si aggiunge a Rio</div><div class="t-plan-price">+ € 15</div><div class="t-plan-per">al mese</div><ul class="t-checks f-list"><li>Banda minima garantita</li><li>Qualità delle telefonate garantita</li><li>IP fisso</li></ul></div>
-<div class="f-op" aria-hidden="true">=</div>
-<div class="t-plan t-plan--top"><div class="nizioleto"><div class="nizioleto__cornice"><span class="nizioleto__testo">Canale</span></div></div><div class="t-plan-hours">La fibra garantita</div><div class="t-plan-price"><span class="f-da">da</span>€ 75</div><div class="t-plan-per">al mese</div><div class="t-plan-how">Per chi ha un centralino, le telecamere o più sedi collegate</div></div>
+<div class="t-plans-head"><div class="t-sec-head">Come funziona · Una cosa per volta</div></div>
+<div class="f-spieg">
+<section class="f-box"><h3 class="f-h">La garanzia</h3><div class="f-txt"><ul class="f-punti">
+<li>Canale è Rio con la garanzia, per <b>€ 15 al mese in più</b>.</li>
+<li>La garanzia: <b>banda minima garantita, qualità delle telefonate garantita e IP fisso</b>.</li>
+<li>La sceglie chi ha <b>un centralino, le telecamere o più sedi collegate</b>.</li>
+<li>Ghebo e Rio <b>non hanno</b> banda minima garantita né IP fisso.</li>
+<li>La sicurezza è la stessa su Rio e su Canale: <b>il router lo configuriamo e lo controlliamo noi</b>.</li>
+</ul></div></section>
+<section class="f-box"><h3 class="f-h">Il telefono e i minuti</h3><div class="f-txt">
+<div class="f-sub">Con Rio e Canale</div>
+<ul class="f-punti">
+<li><b>Un numero di telefono e 60 minuti</b> di chiamate al mese, compresi.</li>
+<li>Con 1.000 minuti: <b>€ 15 al mese in più</b>.</li>
+<li>Fino a tre numeri in più: <b>€ 5 al mese</b>.</li>
+<li>Il numero e i minuti compresi sono <b>uno per azienda</b>, anche con più fibre.</li>
+</ul>
+<div class="f-sub">Dove valgono i minuti</div>
+<ul class="f-punti">
+<li>Verso <b>fissi e cellulari italiani</b>.</li>
+<li>Verso i fissi di <b>29 Paesi europei</b> e verso gli <b>Stati Uniti</b>, fissi e cellulari.</li>
+<li>Nel mese, i minuti verso i Paesi esteri dell’elenco sono compresi <b>fino a quanti sono i minuti verso fissi e cellulari italiani</b>.</li>
+<li>Quelli in più si pagano a consumo, <b>€ 0,05 + IVA al minuto</b>.</li>
+</ul>
+<div class="f-sub">Oltre i minuti compresi</div>
+<ul class="f-punti">
+<li>Ogni minuto costa <b>€ 0,05 + IVA</b>.</li>
+<li>Le altre chiamate verso l’estero e i numeri a sovrapprezzo si aprono <b>su richiesta</b> e si pagano a consumo.</li>
+<li>Ghebo è solo internet: <b>non ha un numero di telefono</b>.</li>
+</ul>
+<details class="f-paesi"><summary>I 29 Paesi europei</summary><p>Austria, Belgio, Cipro, Croazia, Danimarca, Estonia, Francia, Germania, Grecia, Irlanda, Lettonia, Lituania, Lussemburgo, Malta, Norvegia, Paesi Bassi, Polonia, Portogallo, Regno Unito, Repubblica Ceca, Romania, San Marino, Slovacchia, Slovenia, Spagna, Svezia, Svizzera, Ungheria e Vaticano: verso i numeri fissi. Negli Stati Uniti, fissi e cellulari.</p></details></div></section>
+<section class="f-box"><h3 class="f-h">Il backup 4G</h3><div class="f-txt"><ul class="f-punti">
+<li>È la <b>connessione di riserva</b>: un secondo modem che va sulla rete dei cellulari.</li>
+<li>Se la fibra si ferma, internet e telefoni <b>passano da soli sul 4G</b>.</li>
+<li>Quando la fibra torna, <b>tutto torna sulla fibra da solo</b>.</li>
+<li>Per Rio e Canale: <b>€ 10 al mese</b>, più <b>€ 200 all’inizio</b> per attivazione e modem, IVA esclusa.</li>
+</ul></div></section>
+<section class="f-box"><h3 class="f-h">L’assistenza</h3><div class="f-txt"><ul class="f-punti">
+<li><b>Al telefono risponde una persona</b>: <a href="tel:+390410980245">041 098 0245</a></li>
+<li><b>Dal lunedì al venerdì</b> dalle 8:30: fino alle <b>19:30</b> per le aziende, fino alle <b>21:30</b> per la casa.</li>
+<li>Su WhatsApp, al <a href="https://wa.me/393515008464?text=Ciao%2C%20vorrei%20verificare%20la%20copertura%20della%20fibra." target="_blank" rel="noopener">351 500 8464</a>, e per mail, a <a href="mailto:info@be-bo.it">info@be-bo.it</a>: <b>in ogni momento</b>.</li>
+</ul></div></section>
+<section class="f-box"><h3 class="f-h">Le spese iniziali</h3>
+<div class="f-txt"><div class="f-sub">Per le aziende · IVA esclusa</div>
+<div class="t-bill"><div><span>Attivazione</span><b>€ 100 a fibra</b></div><div><span>Router nuovo, che resta vostro</span><b>da € 92</b></div><div><span>Passaggio di un numero</span><b>€ 30</b></div><div><span>Numero nuovo</span><b>€ 40</b></div><div><span>Backup 4G, se lo scegliete: attivazione e modem</span><b>€ 200</b></div><div class="tot"><span>Il nostro lavoro per il passaggio</span><b>compreso</b></div></div>
+<div class="f-sub">Per la casa · IVA inclusa</div>
+<div class="t-bill"><div><span>Attivazione, anche in 12 rate senza interessi</span><b>€ 122</b></div><div><span>Router: il tuo, oppure il nostro MikroTik nuovo, già configurato, che resta tuo</span><b>€ 112,24</b></div></div>
+<div class="f-sub">Ghebo con l’attivazione a rate</div>
+<div class="t-bill"><div><span>Il primo anno, al mese</span><b>€ 58,17</b></div><div><span>L’ultimo mese del primo anno</span><b>€ 58,13</b></div><div><span>Dal secondo anno, al mese</span><b>€ 48</b></div></div>
+</div></section>
+<section class="f-box"><h3 class="f-h">Pagamento e contratto</h3><div class="f-txt"><ul class="f-punti">
+<li>Si paga <b>solo con addebito diretto</b> sul conto, <b>il 5 di ogni mese</b>.</li>
+<li>Contratto di <b>24 mesi</b> per le aziende e di <b>12 mesi</b> per la casa.</li>
+<li>Per la casa ci sono <b>14 giorni per ripensarci</b>.</li>
+<li>Nel passaggio prima si attiva la fibra nuova, poi si spostano i numeri: <b>i telefoni non restano muti</b>.</li>
+</ul></div></section>
 </div>
-<div class="f-extra">
-<div class="f-box">
-<div class="t-sec-head">Aggiunte · Al mese</div>
-<div class="t-bill">
-<div><span>Backup 4G, per quando la fibra si ferma</span><b>da € 10</b></div>
-<div><span>Fino a tre numeri in più</span><b>€ 5</b></div>
-<div><span>1.000 minuti di chiamate, al posto dei 60</span><b>+ € 15</b></div>
-</div>
-</div>
-<div class="f-box">
-<div class="t-sec-head">All’inizio · Una volta sola</div>
-<div class="t-bill">
-<div><span>Attivazione</span><b>€ 100 a fibra</b></div>
-<div><span>Router nuovo, che resta vostro</span><b>da € 92</b></div>
-<div><span>Passaggio di un numero</span><b>€ 30</b></div>
-<div><span>Backup 4G, se lo scegliete: attivazione e modem</span><b>€ 200</b></div>
-</div>
-</div>
-</div>
-<p class="t-note">Prezzi a partire da, al mese e IVA esclusa, con contratto di 24 mesi. Il numero e i 60 minuti compresi sono uno per azienda, anche con più fibre, e valgono verso fissi e cellulari italiani; oltre, si pagano € 0,05 al minuto. Estero e numeri a sovrapprezzo si aprono su richiesta, a consumo. Nell’offerta su misura trovate, voce per voce, quello che serve alla vostra sede.</p>
+<p class="t-note">Prezzi delle aziende IVA esclusa, prezzi della casa IVA inclusa. Nell’offerta su misura trovate, voce per voce, quello che serve.</p>
 </div>
 
 <div class="t-block">
@@ -363,13 +427,13 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
 <div>
 <div class="t-addon-tag">Verifica della copertura</div>
 <h3>La fibra arriva da voi? Ve lo diciamo noi, senza impegno</h3>
-<p>Mandateci l’indirizzo della sede: controlliamo la copertura e vi prepariamo un’offerta su misura.</p>
+<p>Mandateci l’indirizzo, di casa o della sede: controlliamo la copertura e vi prepariamo un’offerta su misura.</p>
 </div>
 <a class="t-btn t-btn-red" href="https://wa.me/393515008464?text=Ciao%2C%20vorrei%20verificare%20la%20copertura%20della%20fibra." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.42 1.3-1.95 1.34-.5.05-.97.23-3.27-.68-2.77-1.09-4.51-3.92-4.65-4.1-.13-.18-1.11-1.48-1.11-2.82 0-1.34.7-2 .95-2.27.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.56.79 1.93.86 2.07.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.57.16.27.71 1.18 1.53 1.91 1.05.94 1.94 1.23 2.22 1.37.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.33z"/></svg>Scrivici</a>
 </div>
 <div class="t-why">
 <div class="t-sec-head">Perché la fibra di BeBo</div>
-<ul class="t-checks t-checks--2col"><li>Un contratto e una fattura, per fibra e telefono</li><li>Una persona da chiamare, che conosce la vostra rete</li><li>Router nuovo, configurato e controllato da noi</li><li>Nel passaggio i telefoni non restano muti</li><li>Rete, Wi-Fi, centralino e telecamere con lo stesso referente</li><li>Il nostro lavoro per il passaggio è compreso</li></ul>
+<ul class="t-checks t-checks--2col"><li>Un contratto e una fattura, per fibra e telefono</li><li>Una persona da chiamare, al telefono e su WhatsApp</li><li>In azienda il router è nuovo, configurato e controllato da noi</li><li>Nel passaggio i telefoni non restano muti</li><li>Rete, Wi-Fi, centralino e telecamere con lo stesso referente</li><li>Il nostro lavoro per il passaggio è compreso</li></ul>
 </div>
 </div>
 </div>
@@ -379,7 +443,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
     <div>
       <span class="kicker">Contatti</span>
       <h2>Vediamo se la fibra arriva da voi</h2>
-      <p>Mandateci l’indirizzo della sede: verifichiamo la copertura e vi prepariamo un’offerta su misura, senza impegno. Scrivi o chiama: risponde chi poi verrà da voi, non un centralino.</p>
+      <p>Mandateci l’indirizzo, di casa o della sede: verifichiamo la copertura e vi prepariamo un’offerta su misura, senza impegno.<br>Scrivi o chiama: ti risponde una persona.</p>
       <div class="ctas">
         <a class="btn btn-light" href="https://wa.me/393515008464?text=Ciao%2C%20vorrei%20verificare%20la%20copertura%20della%20fibra." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg>Scrivici su WhatsApp</a>
         <a class="btn btn-line" href="tel:+390410980245">Chiama</a>
