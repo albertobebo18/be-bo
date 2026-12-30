@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Buono regalo — BeBo</title>
-<meta name="description" content="Da 1 a 8 ore di tecnico da regalare a Natale, a Venezia e nelle isole, dall’11 gennaio al 30 giugno 2027. Si paga con PayPal; buono e fattura arrivano per mail.">
-<meta property="og:title" content="Quest’anno regala un tecnico — buono regalo BeBo">
-<meta property="og:description" content="Da 1 a 8 ore di tecnico da regalare a Natale, a Venezia e nelle isole, dall’11 gennaio al 30 giugno 2027. Si paga con PayPal; buono e fattura arrivano per mail.">
+<meta name="description" content="Da 1 a 8 ore di tecnico da regalare, a Venezia e nelle isole, da usare entro 12 mesi. Si paga con PayPal o con la carta; buono e fattura arrivano per mail.">
+<meta property="og:title" content="Regala un tecnico — buono regalo BeBo">
+<meta property="og:description" content="Da 1 a 8 ore di tecnico da regalare, a Venezia e nelle isole, da usare entro 12 mesi. Si paga con PayPal o con la carta; buono e fattura arrivano per mail.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta name="theme-color" content="#1a1f2e">
@@ -97,112 +97,287 @@ footer a:hover{color:var(--ink)}
   .page-hero{padding:56px 0 40px}
   .contact .wrap{grid-template-columns:1fr;gap:40px}
 }
-/* buono regalo */
-.shop{padding:64px 0 88px}
-.shop .grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:64px;align-items:start}
-fieldset{border:0;margin:0 0 48px;padding:0;min-width:0}
-legend{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:31px;line-height:1.1;padding:0}
-legend .n{color:var(--granata);margin-right:12px}
-.hint{color:var(--ink-soft);font-size:15px;margin-top:8px}
-.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
-.opt{position:relative;display:block;cursor:pointer;border:1px solid var(--line);background:#fff;padding:16px 16px 14px;transition:border-color .2s,box-shadow .2s}
-.opt input{position:absolute;opacity:0;pointer-events:none}
-.opt .t{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
-.opt .p{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:36px;line-height:1;margin-top:8px;color:var(--ink)}
-.opt .s{display:block;font-size:13px;color:var(--muted);margin-top:8px}
-.opt:hover{border-color:var(--gold-soft)}
-.opt:has(input:checked){border-color:var(--granata);box-shadow:inset 0 0 0 1px var(--granata)}
-.opt:has(input:checked) .p{color:var(--granata)}
-.opt:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
-.sub{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--granata);font-weight:500;margin-top:34px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
-.row.addr{grid-template-columns:120px minmax(0,1fr) 96px}
-.field{display:flex;flex-direction:column;gap:6px;margin-top:16px;min-width:0}
-.field label{font-size:13px;font-weight:500;color:var(--ink-soft)}
-.field label small{font-size:12px;font-weight:400;color:var(--muted)}
-.field input{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #cfcfc7;border-radius:2px;padding:12px 14px;width:100%;transition:border-color .2s,box-shadow .2s}
-.field input::placeholder{color:#b3b3ac}
-.field input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(195,162,81,.25)}
-.field input.up{text-transform:uppercase}
-.field .err{display:none;font-size:13px;color:var(--granata)}
-.field.bad input{border-color:var(--granata)}
-.field.bad .err{display:block}
-.seg{display:inline-flex;border:1px solid var(--ink);border-radius:2px;margin-top:20px}
-.seg label{cursor:pointer;position:relative}
-.seg input{position:absolute;opacity:0;pointer-events:none}
-.seg span{display:block;padding:10px 22px;font-size:14px;font-weight:500;color:var(--ink)}
-.seg input:checked+span{background:var(--ink);color:var(--paper)}
-.seg input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
-.note{font-size:13px;color:var(--muted);margin-top:14px}
-.note a{color:var(--granata)}
-.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--ink-soft);cursor:pointer}
-.check input{margin-top:3px;width:18px;height:18px;accent-color:var(--granata);flex:none}
-.check a{color:var(--granata)}
-.check.bad{color:var(--granata)}
-.card{position:sticky;top:96px;background:#fff;border:1px solid var(--line);border-top:2px solid var(--granata);padding:30px 30px 28px}
-.card .bow{position:absolute;top:-36px;right:-14px;width:120px;height:auto;pointer-events:none}
-.card .kicker{margin-bottom:12px}
-.card h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:31px;line-height:1.1;max-width:11ch}
-.card .price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:66px;line-height:1;color:var(--granata);margin-top:18px}
-.card .vat{font-size:13px;color:var(--muted);margin-top:6px}
-.card ul{list-style:none;margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--line)}
-.card li{font-size:14px;color:var(--ink-soft);padding-left:18px;position:relative;margin-top:8px;line-height:1.55}
-.card li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
-.pay{width:100%;justify-content:center;margin-top:26px;padding:17px 22px;font-size:15px;background:var(--granata);border-color:var(--granata);cursor:pointer}
-.pay:hover{background:var(--granata-dk);border-color:var(--granata-dk)}
-.pay[disabled]{opacity:.65;cursor:wait}
-.small{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.55}
-.notice{display:none;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:24px 28px;margin-bottom:48px;max-width:720px}
-.notice.on{display:block}
-.notice.ok{border-left-color:var(--granata)}
-.notice h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:34px;line-height:1.1}
-.notice p{color:var(--ink-soft);margin-top:8px}
-.notice a{color:var(--granata)}
-.terms{background:var(--paper-2);padding:76px 0}
-.terms dl{display:grid;grid-template-columns:220px minmax(0,1fr);border-top:1px solid var(--ink);margin-top:36px;max-width:880px}
-.terms dt,.terms dd{padding:16px 0;border-bottom:1px solid var(--line)}
-.terms dt{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--granata);font-weight:500;padding-top:20px}
-.terms dd{color:var(--ink-soft);font-size:15.5px;line-height:1.65}
-.terms a{color:var(--granata)}
-[hidden]{display:none!important}
-.field.good label::after{content:" ✓";color:var(--gold);font-weight:600}
-.hint-mail{font-size:13px;color:var(--ink-soft)}
-.hint-mail button{font:inherit;color:var(--granata);background:none;border:0;border-bottom:1px solid currentColor;padding:0;cursor:pointer}
-.conferma{position:fixed;inset:0;z-index:100;background:rgba(26,31,46,.55);display:flex;align-items:center;justify-content:center;padding:20px}
-.conferma-box{background:var(--paper);width:100%;max-width:580px;max-height:calc(100vh - 40px);overflow:auto;padding:32px 32px 28px;border-top:3px solid var(--granata);box-shadow:0 20px 60px rgba(0,0,0,.25)}
-.conferma-box h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1;margin-top:10px}
-.conferma-box dl{display:grid;grid-template-columns:140px minmax(0,1fr);margin-top:20px;border-top:1px solid var(--line)}
-.conferma-box dt,.conferma-box dd{padding:10px 0;border-bottom:1px solid var(--line)}
-.conferma-box dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:13px}
-.conferma-box dd{font-size:15px;color:var(--ink);overflow-wrap:anywhere}
-.conf-btn{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.conf-btn .pay{width:auto;flex:1;margin-top:0}
-@media (max-width:900px){
-  .shop .grid{grid-template-columns:1fr;gap:40px}
-  .card{position:relative;top:0}
-}
-@media (max-width:760px){
-  .shop{padding:44px 0 64px}
-  .opts{gap:8px}
-  .opt{padding:12px 10px 10px}
-  .opt .t{font-size:10px;letter-spacing:.1em}
-  .opt .p{font-size:25px;margin-top:6px}
-  .row{grid-template-columns:1fr}
-  .row.addr{grid-template-columns:96px minmax(0,1fr) 74px;gap:0 10px}
-  .terms{padding:56px 0}
-  .terms dl{grid-template-columns:1fr}
-  .terms dt{border-bottom:0;padding-bottom:0}
-  .card{padding:26px 22px 24px}
-  .card .bow{width:94px;top:-28px;right:-6px}
-  .conferma-box{padding:24px 20px}
-  .conferma-box dl{grid-template-columns:1fr}
-  .conferma-box dt{border-bottom:0;padding-bottom:0}
-  .conf-btn .btn{width:100%;justify-content:center}
-}
+
+.block{padding:72px 0 0}
+.block:last-of-type{padding-bottom:92px}
+.label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--granata);font-weight:500;margin-bottom:22px}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.plan{background:var(--paper);padding:30px 24px;position:relative}
+.plan.featured{background:var(--ink);color:var(--paper)}
+.plan-badge{position:absolute;top:18px;right:18px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:4px 9px;border-radius:2px;font-weight:500}
+.plan-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:400}
+.plan-target{font-size:13px;line-height:1.5;color:var(--ink-soft);margin:4px 0 22px;min-height:3em}
+.plan.featured .plan-target{color:rgba(250,250,248,.6)}
+.plan-price{font-family:'Cormorant Garamond',Georgia,serif;font-size:50px;font-weight:300;line-height:1;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.plan-price-note{font-size:12px;color:var(--ink-soft);margin:6px 0 22px}
+.plan.featured .plan-price-note{color:rgba(250,250,248,.55)}
+.plan-features{list-style:none;border-top:1px solid var(--line)}
+.plan.featured .plan-features{border-top-color:rgba(250,250,248,.16)}
+.plan-features li{font-size:13.5px;color:var(--ink-soft);padding:9px 0 9px 20px;border-bottom:1px solid var(--line);position:relative;line-height:1.45}
+.plan-features li::before{content:"";position:absolute;left:0;top:17px;width:9px;height:1px;background:var(--gold)}
+.plan.featured .plan-features li{color:rgba(250,250,248,.8);border-bottom-color:rgba(250,250,248,.1)}
+.plan-features li:last-child{border-bottom:none}
+.plan-features li.no{color:#b4b4ae}
+.plan-features li.no::before{background:#cfcfc8}
+.plans-note{font-size:14px;color:var(--ink-soft);line-height:1.75;padding:20px 0;max-width:820px}
+.priority-box{border:1px solid var(--line);border-left:3px solid var(--granata);background:var(--paper-2);padding:26px 30px;margin-top:12px}
+.priority-box h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:400;margin-bottom:8px}
+.priority-box p{font-size:15px;color:var(--ink-soft);line-height:1.75;max-width:720px}
+.multi-box{border-left-color:var(--gold)}
+.spot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.spot-card{background:var(--paper);padding:28px 26px}
+.spot-card h3{font-size:16px;font-weight:500;margin-bottom:8px}
+.spot-price{font-family:'Cormorant Garamond',Georgia,serif;font-size:38px;font-weight:300;color:var(--granata);line-height:1.1;margin-bottom:8px;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.spot-price span{font-family:'DM Sans',sans-serif}
+.spot-card p{font-size:14px;color:var(--ink-soft);line-height:1.65}
+.spot-note{font-size:14px;color:var(--ink-soft);padding:20px 0;line-height:1.7}
+@media (max-width:960px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.plans,.spot-grid{grid-template-columns:1fr}.plan-target{min-height:0}}
 .nav-links a.dono{color:var(--granata);font-weight:500}
 
 /* menu con BeBo IT: su telefono le voci restano su una riga e la fila scorre */
 @media (max-width:760px){.nav-links{gap:18px}.nav-links a{white-space:nowrap;flex-shrink:0}}
+
+/* ===== Pagina BeBo IT nello stile BeBoCom (schede bordeaux, striscia scura, oro) ===== */
+/* nizioleti: componente di Gemini (14/12/2026), carattere Stardos Stencil 400, licenza OFL */
+@font-face{font-family:'Stardos Stencil';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/stardos-stencil-400.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/cormorant-garamond-700.woff2') format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/dm-sans-700.woff2') format('woff2')}
+.tel{--t-burgundy:#80072a;--t-gold:#c8a96e;--t-gold-dark:#a3823f;--t-white:#fff;padding:44px 0 88px}
+.tel .num,.t-price-big,.t-plan-price{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.t-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.t-pill-ink{display:inline-block;background:var(--ink);color:var(--t-white);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.t-tag{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--t-gold-dark);border-left:2px solid var(--t-gold);padding-left:12px}
+.t-lead{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(30px,3.9vw,44px);line-height:1.1;color:var(--ink);max-width:31ch;margin-bottom:26px}
+.t-card{background:var(--t-white);border:1px solid var(--t-gold);border-radius:20px;overflow:hidden}
+.t-hero{background:var(--t-burgundy);color:var(--t-white);padding:34px 36px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.t-badge{display:inline-block;background:var(--t-gold);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.t-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(28px,3.4vw,38px);line-height:1.08;margin-bottom:12px}
+.t-desc{font-size:16px;line-height:1.6;color:rgba(255,255,255,.92);max-width:34em}
+.t-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.t-btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:99px;border:1.5px solid transparent}
+.t-btn-light{background:var(--t-white);color:var(--t-burgundy)}
+.t-btn-line{border-color:rgba(255,255,255,.7);color:var(--t-white)}
+.t-btn-red{background:var(--t-burgundy);color:var(--t-white)}
+.t-btn:hover{opacity:.9}
+.t-btn svg{width:17px;height:17px;fill:currentColor}
+.t-price{background:var(--t-white);color:var(--ink);border-radius:16px;padding:24px 22px;text-align:center}
+.t-price-lbl{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t-burgundy)}
+.t-price-big{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:72px;line-height:.95;margin:8px 0 6px}
+.t-price-per{font-size:14px;font-weight:700}
+.t-price-alt{margin-top:12px;padding-top:10px;border-top:1px solid var(--t-gold);font-size:13.5px;font-weight:700;color:var(--t-burgundy)}
+.t-strip{display:grid;grid-template-columns:repeat(3,1fr);background:var(--ink);color:var(--t-white);text-align:center}
+.t-strip div{padding:16px 10px}
+.t-strip div+div{border-left:1px solid rgba(200,169,110,.35)}
+.t-strip b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:26px;line-height:1.1;color:var(--t-gold)}
+.t-strip span{display:block;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-top:4px}
+.t-body{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;padding:30px 36px 32px}
+.t-sec-head{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--t-burgundy);margin-bottom:14px}
+.t-checks{list-style:none;display:flex;flex-direction:column;gap:10px}
+.t-checks li{position:relative;padding-left:30px;font-size:15px;line-height:1.45;color:var(--ink)}
+.t-checks li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--t-burgundy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.2 10.4l3 3 6.6-7' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.t-checks--2col{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.t-bill{background:var(--paper);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.t-bill div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px}
+.t-bill b{font-weight:700;white-space:nowrap}
+.t-bill div>:last-child{white-space:nowrap;text-align:right}
+.t-bill .tot{margin-top:4px;padding-top:12px;border-top:1px solid var(--t-gold);font-weight:700}
+.t-block{margin-top:56px}
+.t-plans-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.t-plans-head .t-sec-head{margin-bottom:0}
+.t-plans-sub{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-gold-dark)}
+.t-plans{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.t-plan{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:26px 14px 22px;text-align:center;position:relative}
+.t-plan--top{background:var(--t-burgundy);border-color:var(--t-burgundy);color:var(--t-white)}
+.t-flag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--t-gold);color:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:99px;white-space:nowrap}
+
+    .nizioleto {
+      --u: calc(var(--nizioleto-max-w, 160px) / 10);
+      font-size: var(--u);
+      display: inline-flex; width: fit-content; max-width: var(--nizioleto-max-w, 160px);
+      box-sizing: border-box; align-items: center; justify-content: center;
+      padding: 0.22em;
+      background-color: #f5f2eb;
+      background-image:
+        radial-gradient(rgba(110, 100, 85, 0.06) 1px, transparent 0),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+      background-size: 0.6em 0.6em, 8em 8em;
+      border-radius: 0.07em;
+      border: 0.05em solid rgba(55, 48, 38, 0.25);
+      box-shadow: 0 0.12em 0.24em rgba(0, 0, 0, 0.15), 0 0.03em 0.06em rgba(0, 0, 0, 0.10), inset 0 0.04em 0.06em rgba(255, 255, 255, 0.75);
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .nizioleto__cornice {
+      display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+      padding: 0.58em 0.78em 0.52em 0.78em;
+      border: 0.14em solid #1c1b1a; border-radius: 0.04em;
+    }
+    .nizioleto__testo {
+      font-family: 'Stardos Stencil', Georgia, serif; font-weight: 400; color: #1c1b1a;
+      text-transform: uppercase; line-height: 0.95; white-space: nowrap; text-align: center;
+      font-size: 1.18em; letter-spacing: 0.04em;
+    }
+
+.t-plan .nizioleto{--nizioleto-max-w:160px}
+.t-plan-hours{margin-top:14px;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-burgundy)}
+.t-plan--top .t-plan-hours{color:var(--t-gold)}
+.t-plan-price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:44px;line-height:1;margin-top:14px;white-space:nowrap}
+.t-plan-per{font-size:12.5px;font-weight:700;margin-top:4px}
+.t-plan-how{font-size:13.5px;line-height:1.45;margin-top:14px;padding-top:12px;border-top:1px solid var(--t-gold)}
+.t-plan--top .t-plan-how{border-top-color:rgba(200,169,110,.6)}
+.t-note{font-size:14px;line-height:1.7;color:var(--ink-soft);margin-top:18px;max-width:860px}
+.t-note a,.t-why a{color:var(--t-burgundy)}
+.t-addon{border:2px solid var(--t-burgundy);border-radius:16px;background:var(--t-white);padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.t-addon-tag{display:inline-block;background:var(--t-burgundy);color:var(--t-white);font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 11px;border-radius:99px;margin-bottom:8px}
+.t-addon h3{font-size:19px;font-weight:700;margin-bottom:4px}
+.t-addon p{font-size:15px;line-height:1.55;color:var(--ink)}
+.t-why{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);padding:26px 28px;margin-top:20px}
+@media (max-width:980px){.t-plans{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:26px}}
+@media (max-width:860px){.t-hero{grid-template-columns:1fr;padding:28px 24px}.t-body{grid-template-columns:1fr;padding:24px}.t-checks--2col{grid-template-columns:1fr}}
+@media (max-width:640px){.tel{padding-top:30px}.t-strip{grid-template-columns:1fr}.t-strip div+div{border-left:none;border-top:1px solid rgba(200,169,110,.35)}
+.t-plans{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;row-gap:24px}.t-plan{padding:24px 8px 18px}.t-plan .nizioleto{--nizioleto-max-w:140px}.t-plan-price{font-size:36px}
+.t-addon{flex-direction:column;align-items:flex-start;padding:22px}.t-why{padding:22px}.t-price-big{font-size:60px}}
+
+/* ===== Tariffe nello stile dei volantini ===== */
+.t-box{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:22px 22px}
+.t-intro{font-size:17px;line-height:1.7;color:var(--ink-soft);max-width:640px;margin:-10px 0 26px}
+.t-plans4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.t-plan4{background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:26px 20px 20px;position:relative}
+.t-plan4--top{background:var(--t-burgundy);border-color:var(--t-burgundy);color:var(--t-white)}
+.t-plan4-name{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.05}
+.t-plan4-tgt{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-burgundy);margin-top:6px;min-height:2.8em}
+.t-plan4--top .t-plan4-tgt{color:var(--t-gold)}
+.t-plan4-price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:48px;line-height:1;margin-top:12px;font-variant-numeric:lining-nums}
+.t-plan4-per{font-size:12.5px;font-weight:700;margin:4px 0 16px;padding-bottom:14px;border-bottom:1px solid var(--t-gold)}
+.t-plan4--top .t-plan4-per{border-bottom-color:rgba(200,169,110,.6)}
+.t-checks--sm{gap:8px}
+.t-checks--sm li{font-size:14px;padding-left:28px}
+.t-checks--sm li::before{width:18px;height:18px;background-size:12px}
+.t-plan4--top .t-checks li{color:var(--t-white)}
+.t-plan4--top .t-checks li::before{background-color:var(--t-gold)}
+.t-checks li.no{color:#a9a9a2;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25)}
+.t-checks li.no::before{background:#e2e2dc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10h8' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.t-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.t-addon--box{display:block}
+.t-addon--box h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:24px;line-height:1.15;margin:4px 0 8px}
+.t-addon--box p{font-size:15px;line-height:1.65}
+.t-box--gold{border-left:4px solid var(--t-gold)}
+.t-box--gold h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:24px}
+.t-box--gold p{font-size:15px;line-height:1.65;color:var(--ink)}
+.t-spot h3{font-family:'DM Sans',sans-serif;font-size:17px;font-weight:700}
+.t-spot-price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.1;color:var(--t-burgundy);margin:6px 0 10px;font-variant-numeric:lining-nums}
+.t-spot-price span{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:var(--ink-soft);margin-left:6px}
+.t-spot p{font-size:14.5px;line-height:1.6;color:var(--ink-soft)}
+.t-spot-foot{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px!important}
+.t-box--wide{grid-column:1 / -1}
+@media (max-width:980px){.t-plans4{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}}
+@media (max-width:640px){.t-plans4,.t-grid2{grid-template-columns:1fr}.t-plan4-tgt{min-height:0}}
+
+.t-price--link{display:block;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}.t-price--link:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+
+/* ===== Buono regalo nello stile dei volantini (28/12/2026) ===== */
+[hidden]{display:none!important}
+.b-hero .t-hero{grid-template-columns:1.1fr 1fr}
+.b-voucher{background:var(--paper);color:var(--ink);border-radius:12px;padding:10px;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.b-voucher-in{border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-4px;padding:20px 22px 18px}
+.b-v-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.b-v-top svg{height:22px;width:auto;display:block}
+.b-v-top span{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--t-burgundy)}
+.b-v-t{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:34px;line-height:1.05;margin:18px 0 14px;font-variant-numeric:lining-nums}
+.b-v-n{display:grid;grid-template-columns:auto 1fr;gap:9px 10px;font-size:13px;color:var(--ink-soft);align-items:end}
+.b-v-n b{display:block;border-bottom:1px solid var(--ink);min-height:23px;font-weight:500;font-size:15px;color:var(--ink);overflow-wrap:anywhere}
+.b-v-f{margin-top:14px;font-size:11.5px;color:var(--ink-soft)}
+.b-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.b-step{position:relative;text-align:center;background:var(--t-white);border:1px solid var(--t-gold);border-radius:16px;padding:22px 14px 18px}
+.b-step svg{width:46px;height:46px;stroke:var(--t-burgundy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.b-step h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:23px;line-height:1.1;margin-top:8px}
+.b-step p{font-size:14px;line-height:1.45;color:var(--ink-soft);margin-top:5px}
+.b-step+.b-step::before{content:"";position:absolute;left:-22px;top:50%;width:11px;height:11px;border-top:2px solid var(--t-gold-dark);border-right:2px solid var(--t-gold-dark);transform:translateY(-50%) rotate(45deg)}
+.shop,#condizioni{scroll-margin-top:60px}
+.shop .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px;align-items:start}
+.shop fieldset{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);margin:0 0 20px;padding:26px 28px 28px;min-width:0}
+.shop legend{float:left;width:100%;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:28px;line-height:1.1;padding:0}
+.shop legend+*{clear:both}
+.shop legend .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--t-burgundy);color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;margin-right:12px;vertical-align:4px}
+.hint{color:var(--ink-soft);font-size:15px;padding-top:10px}
+.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-top:20px}
+.opt{position:relative;display:block;cursor:pointer;border:1px solid var(--line);border-radius:12px;background:#fff;padding:14px 10px 13px;text-align:center;transition:border-color .2s,background .2s}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .t{display:block;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--t-burgundy);font-weight:700}
+.opt .p{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:32px;line-height:1;margin-top:7px;white-space:nowrap}
+.opt:hover{border-color:var(--t-gold-dark)}
+.opt:has(input:checked){background:var(--t-burgundy);border-color:var(--t-burgundy);color:#fff}
+.opt:has(input:checked) .t{color:var(--t-gold)}
+.opt:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+.sub{display:block;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--t-burgundy);font-weight:700;margin-top:28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.row.addr{grid-template-columns:110px minmax(0,1fr) 96px}
+.field{display:flex;flex-direction:column;gap:6px;margin-top:16px;min-width:0}
+.field label{font-size:13px;font-weight:500;color:var(--ink-soft)}
+.field label small{font-size:12px;font-weight:400;color:#6f6f69}
+.field input{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #cfcfc7;border-radius:10px;padding:12px 14px;width:100%;transition:border-color .2s,box-shadow .2s}
+.field input::placeholder{color:#b3b3ac}
+.field input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(195,162,81,.25)}
+.field input.up{text-transform:uppercase}
+.field input.up::placeholder{text-transform:none}
+.field .err{display:none;font-size:13px;color:var(--granata)}
+.field.bad input{border-color:var(--granata)}
+.field.bad .err{display:block}
+.field.good label::after{content:" ✓";color:var(--t-gold-dark);font-weight:700}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:99px;overflow:hidden;margin-top:18px}
+.seg label{cursor:pointer;position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;padding:10px 24px;font-size:14px;font-weight:700}
+.seg input:checked+span{background:var(--ink);color:var(--paper)}
+.seg label:has(input:focus-visible){box-shadow:inset 0 0 0 2px var(--gold)}
+.note{font-size:13.5px;color:var(--ink-soft);margin-top:16px}
+.note a,.check a,.notice a,.b-terms a{color:var(--t-burgundy)}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--ink);cursor:pointer;padding:4px 6px}
+.check input{margin-top:3px;width:18px;height:18px;accent-color:var(--granata);flex:none}
+.check.bad{color:var(--granata);font-weight:500}
+.hint-mail{font-size:13px;color:var(--ink-soft)}
+.hint-mail button{font:inherit;color:var(--granata);background:none;border:0;border-bottom:1px solid currentColor;padding:0;cursor:pointer}
+.b-sum{position:sticky;top:88px;background:var(--t-white);border:2px solid var(--t-burgundy);border-radius:16px;padding:26px 26px 24px;text-align:center}
+.b-sum h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:28px;line-height:1.1;margin-top:8px}
+.b-sum .price{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:62px;line-height:1;margin-top:12px;color:var(--ink)}
+.b-sum .vat{font-size:13px;font-weight:700;color:var(--ink-soft);margin-top:4px}
+.b-sum ul{text-align:left;margin-top:18px;padding-top:16px;border-top:1px solid var(--t-gold)}
+.b-pay{display:flex;align-items:center;justify-content:center;width:100%;font-family:inherit;font-size:15.5px;font-weight:700;line-height:1.2;padding:16px 20px;border-radius:99px;border:1.5px solid var(--t-burgundy);background:var(--t-burgundy);color:#fff;cursor:pointer;margin-top:20px}
+.b-pay:hover{background:var(--granata-dk);border-color:var(--granata-dk)}
+.b-pay:focus-visible,.b-no:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.b-pay[disabled]{opacity:.65;cursor:wait}
+.b-no{font-family:inherit;font-size:15px;font-weight:700;padding:16px 24px;border-radius:99px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.small{font-size:13px;color:var(--ink-soft);margin-top:12px;line-height:1.5}
+.notice{display:none;background:var(--t-white);border:1px solid var(--t-gold);border-left:4px solid var(--t-gold);border-radius:16px;padding:24px 28px;margin-bottom:24px}
+.notice.on{display:block}
+.notice.ok{border-left-color:var(--t-burgundy)}
+.notice h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.1}
+.notice p{margin-top:8px}
+.b-terms{border:1px solid var(--t-gold);border-radius:16px;background:var(--t-white);padding:8px 28px}
+.b-terms div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 20px;padding:15px 0}
+.b-terms div+div{border-top:1px solid var(--line)}
+.b-terms dt{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--t-burgundy);font-weight:700;padding-top:3px}
+.b-terms dd{font-size:15px;line-height:1.6}
+.conferma{position:fixed;inset:0;z-index:100;background:rgba(26,31,46,.6);display:flex;align-items:center;justify-content:center;padding:20px}
+.conferma-box{background:var(--paper);width:100%;max-width:580px;max-height:calc(100vh - 40px);overflow:auto;padding:30px 32px 28px;border:1px solid var(--t-gold);border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.conferma-box h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:30px;line-height:1.1;margin-top:8px}
+.conferma-box dl{display:grid;grid-template-columns:150px minmax(0,1fr);margin-top:18px;border-top:1px solid var(--t-gold)}
+.conferma-box dt,.conferma-box dd{padding:10px 0;border-bottom:1px solid var(--line)}
+.conferma-box dt{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--t-burgundy);padding-top:13px}
+.conferma-box dd{font-size:15px;overflow-wrap:anywhere}
+.conf-btn{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.conf-btn .b-pay{width:auto;flex:1;margin-top:0}
+@media (max-width:900px){.shop .grid{grid-template-columns:minmax(0,1fr)}.b-sum{position:relative;top:0}.b-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.b-step+.b-step::before{display:none}}
+@media (max-width:860px){.b-hero .t-hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+  .shop fieldset{padding:22px 16px 24px}.opts{gap:8px}.opt{padding:11px 4px 10px;border-radius:10px}.opt .t{font-size:11px;letter-spacing:.04em}.opt .p{font-size:23px;margin-top:5px}
+  .row{grid-template-columns:minmax(0,1fr)}.row.addr{grid-template-columns:84px minmax(0,1fr) 78px;gap:0 10px}
+  .b-voucher-in{padding:16px 16px 14px}.b-v-t{font-size:29px}
+  .b-terms{padding:4px 18px}.b-terms div{grid-template-columns:minmax(0,1fr)}
+  .conferma-box{padding:24px 20px}.conferma-box dl{grid-template-columns:minmax(0,1fr)}.conferma-box dt{border-bottom:0;padding-bottom:0}.conf-btn .b-no{width:100%}
+}
+
+.t-strip b{font-variant-numeric:lining-nums}.b-idee{margin-top:18px}.b-idee li{color:#fff;font-size:16px}.b-idee li::before{background-color:var(--t-gold)}
 
 /* lingua */
 .nav .lang{flex:none;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:7px 11px;line-height:1;margin-right:-24px}
@@ -228,34 +403,67 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
   </div>
 </header>
 <main id="contenuto">
-<section class="page-hero">
-  <div class="wrap">
-    <span class="kicker">Natale 2026 · Buono regalo</span>
-    <h1>Quest’anno regala un tecnico</h1>
-    <p>Da una a otto ore di tecnico da mettere sotto l’albero: per far funzionare i regali tecnologici, sistemare il Wi-Fi di casa o il telefono dei genitori. A Venezia e nelle isole, dall’11 gennaio al 30 giugno 2027.</p>
-  </div>
-</section>
+<div class="tel">
+<div class="wrap">
+<div class="t-top"><span class="t-pill-ink">Buono regalo</span><span class="t-tag">Prezzi IVA inclusa</span></div>
+<h1 class="t-lead">Regala un tecnico.</h1>
+<div class="notice" id="avviso" role="status" aria-live="polite"><h2 id="avviso-t"></h2><p id="avviso-p"></p></div>
 
-<section class="shop">
-  <div class="wrap">
-    <div class="notice" id="avviso" role="status" aria-live="polite"><h2 id="avviso-t"></h2><p id="avviso-p"></p></div>
+<div class="t-card b-hero">
+<div class="t-hero">
+<div>
+<div class="t-badge">Da 1 a 8 ore · da € 70</div>
+<h2 class="t-title">Qualcuno che arriva, sistema e spiega</h2>
+<ul class="t-checks b-idee">
+<li>Il Wi-Fi che non arriva in camera</li>
+<li>Il telefono nuovo dei genitori</li>
+<li>Il computer da mettere a posto</li>
+<li>La casa appena cambiata</li>
+</ul>
+<div class="t-ctas" id="b-cta"><a class="t-btn t-btn-light" href="#scegli">Scegli il buono →</a></div>
+</div>
+<div class="b-voucher"><div class="b-voucher-in">
+<div class="b-v-top"><svg viewBox="0 0 370.8 119.5" xmlns="http://www.w3.org/2000/svg" aria-label="BeBo" role="img"><path fill="#80072A" fill-rule="evenodd" d="M137.05 119.32C136.93 119.31 136.36 119.28 135.80 119.25C132.93 119.10 130.33 118.73 127.30 118.03C121.80 116.76 117.34 115.04 113.78 112.83C108.30 109.44 103.61 105.08 100.24 100.25C97.19 95.88 95.36 91.45 94.26 85.80C93.38 81.30 93.22 75.65 93.83 70.30C94.32 65.94 95.54 61.22 97.11 57.60C99.78 51.46 104.02 46.13 109.97 41.45C115.52 37.09 121.36 34.50 128.35 33.31C131.57 32.76 134.72 32.46 137.28 32.45C139.62 32.45 142.66 32.74 145.40 33.22C151.17 34.24 156.99 36.79 161.40 40.22C166.68 44.34 170.89 50.16 172.82 56.02C174.35 60.66 175.15 66.55 175.15 73.13C175.15 75.91 175.05 77.58 174.77 79.47C174.58 80.75 174.31 82.16 174.24 82.23C174.16 82.31 172.76 82.46 171.30 82.55C170.56 82.60 164.15 82.62 145.05 82.63C131.15 82.63 119.58 82.66 119.35 82.68L118.92 82.72L118.94 83.03C118.97 83.52 119.24 85.25 119.40 85.96C119.82 87.78 120.46 89.29 121.52 90.93C122.36 92.24 123.17 93.22 124.34 94.36C126.49 96.44 128.79 97.94 131.25 98.87C132.30 99.26 132.85 99.43 134.00 99.71C137.81 100.62 142.09 100.75 146.32 100.07C148.77 99.68 151.78 98.79 154.52 97.65C156.41 96.86 157.53 96.32 161.39 94.29C163.16 93.36 164.62 92.60 164.65 92.60C164.71 92.60 165.53 94.06 166.18 95.32C167.02 96.96 167.69 98.49 169.59 103.08C171.02 106.52 172.03 109.23 171.94 109.34C171.86 109.44 170.27 110.57 169.41 111.15C165.61 113.68 160.43 115.87 154.50 117.44C150.76 118.44 147.64 118.97 144.00 119.23C143.01 119.30 137.68 119.37 137.05 119.32ZM28.57 118.47C28.52 118.46 23.40 118.43 17.20 118.40C6.04 118.35 4.65 118.33 3.08 118.17C2.34 118.10 0.25 117.82 0.22 117.79C0.21 117.78 0.17 116.91 0.12 115.85C0.03 114.05 0.03 112.30 0.05 89.40C0.08 46.20 0.08 24.08 0.05 18.58C0.03 16.68 0.03 13.06 0.03 10.53C0.03 5.75 0.06 4.83 0.25 3.10C0.34 2.35 0.67 0.26 0.71 0.22C0.76 0.18 3.08 0.09 5.55 0.04C8.48 -0.01 13.92 0.01 20.77 0.10C22.73 0.13 28.85 0.17 34.38 0.20C44.67 0.25 45.86 0.27 48.52 0.47C54.49 0.93 60.07 2.18 64.25 4.00C70.53 6.73 75.81 11.81 78.39 17.60C79.77 20.70 80.51 23.86 80.75 27.73C80.83 28.92 80.83 32.06 80.75 33.17C80.64 34.90 80.45 36.35 80.14 37.90C79.27 42.34 78.02 45.35 75.78 48.42C74.03 50.83 72.02 52.90 68.39 56.04C67.86 56.50 67.42 56.91 67.42 56.95C67.42 56.98 68.21 57.44 69.18 57.97C73.45 60.31 75.17 61.47 77.48 63.55C78.77 64.72 80.36 66.57 81.40 68.12C82.28 69.43 83.38 71.50 83.94 72.90C85.42 76.58 86.12 80.64 86.03 84.97C85.98 87.87 85.67 90.20 85.00 92.97C83.48 99.17 80.45 104.24 75.90 108.22C72.27 111.39 68.55 113.45 63.40 115.14C60.29 116.16 56.85 116.97 53.22 117.55C50.63 117.96 48.06 118.20 45.13 118.30C42.48 118.39 28.86 118.53 28.57 118.47ZM41.18 97.00C44.87 96.88 47.07 96.62 49.05 96.08C51.47 95.41 53.43 94.38 55.11 92.91C58.90 89.59 60.43 85.35 59.60 80.53C59.00 77.06 57.04 74.08 54.00 71.99C51.61 70.35 48.59 69.28 45.15 68.86C42.95 68.58 42.65 68.57 37.15 68.58C31.82 68.59 25.50 68.68 25.44 68.74C25.35 68.83 25.08 70.92 24.94 72.50C24.85 73.58 24.84 74.39 24.80 82.70C24.76 88.95 24.76 92.08 24.80 92.89C24.85 93.97 25.07 96.74 25.11 96.78C25.16 96.83 29.18 97.02 31.07 97.07C32.41 97.10 39.58 97.05 41.18 97.00ZM136.02 65.95C140.75 65.92 145.50 65.88 146.57 65.85C148.39 65.80 151.33 65.63 151.39 65.58C151.42 65.54 151.17 64.05 150.97 63.15C150.32 60.19 149.24 57.87 147.51 55.70C147.00 55.07 145.89 53.96 145.27 53.47C143.56 52.11 141.59 51.19 139.55 50.81C138.47 50.60 137.81 50.54 136.53 50.54C135.43 50.54 135.16 50.55 134.35 50.67C132.36 50.95 130.91 51.39 129.27 52.21C127.74 52.98 126.49 53.88 124.95 55.31C122.65 57.45 120.95 59.97 119.80 62.98C119.37 64.10 118.88 65.60 118.93 65.65C118.99 65.71 121.46 65.90 122.85 65.95C124.57 66.00 126.70 66.01 136.02 65.95ZM36.72 48.10C42.28 47.93 45.32 47.36 47.86 46.00C49.80 44.95 51.56 43.38 52.74 41.62C53.09 41.10 53.67 40.01 53.92 39.40C54.33 38.39 54.68 36.93 54.80 35.74C54.89 34.82 54.88 33.33 54.78 32.55C54.37 29.41 52.91 26.76 50.52 24.85C49.21 23.80 47.84 23.08 46.18 22.56C44.65 22.08 43.24 21.87 40.88 21.75C39.58 21.69 32.00 21.69 29.68 21.75C27.12 21.82 25.28 21.90 25.24 21.94C25.20 21.98 25.04 23.51 24.95 24.65C24.92 25.02 24.88 26.06 24.85 26.95C24.79 29.06 24.79 41.33 24.85 43.29C24.89 44.57 25.15 47.92 25.21 47.98C25.23 48.00 26.93 48.07 28.20 48.12C29.39 48.15 35.24 48.14 36.72 48.10Z"/><path fill="#C3A251" fill-rule="evenodd" d="M324.85 118.87C318.74 118.62 314.30 117.89 310.18 116.47C304.92 114.66 299.85 111.57 295.50 107.52C293.05 105.24 290.97 102.69 289.07 99.60C286.27 95.08 284.69 90.89 283.68 85.32C282.80 80.47 282.62 75.54 283.12 70.40C283.39 67.67 283.94 64.67 284.66 62.03C285.14 60.22 285.97 57.91 286.70 56.31C288.95 51.35 292.37 46.88 297.01 42.85C300.63 39.71 304.47 37.33 308.85 35.51C312.67 33.93 316.57 33.02 321.60 32.55C324.24 32.30 327.86 32.23 330.50 32.37C339.85 32.89 347.61 35.58 354.25 40.62C359.27 44.42 363.12 48.81 365.64 53.60C368.27 58.59 370.01 65.21 370.53 72.22C370.64 73.72 370.64 77.03 370.53 78.72C369.96 87.53 367.95 94.67 364.51 100.12C362.84 102.77 360.52 105.49 357.80 108.00C353.96 111.54 350.45 113.79 345.89 115.64C341.44 117.45 336.52 118.45 330.23 118.82C329.08 118.89 326.03 118.92 324.85 118.87ZM213.10 118.10C210.69 118.08 205.46 118.05 201.47 118.03C194.34 118.00 193.26 117.97 191.87 117.82C191.23 117.75 189.54 117.51 189.52 117.49C189.47 117.43 189.34 112.21 189.29 107.95C189.24 103.58 189.24 101.98 189.30 98.62C189.38 93.81 189.38 90.62 189.29 86.20C189.25 83.93 189.23 80.64 189.25 75.50C189.27 66.24 189.27 57.06 189.25 47.67C189.23 42.29 189.25 39.00 189.31 34.87C189.39 30.06 189.39 28.49 189.35 23.00C189.26 13.24 189.34 5.46 189.55 3.14C189.65 2.05 189.79 0.74 189.82 0.72C189.82 0.71 190.51 0.66 191.35 0.59C192.86 0.48 192.99 0.48 206.32 0.46C232.26 0.41 232.40 0.41 236.20 0.65C240.34 0.91 242.65 1.18 245.30 1.71C249.45 2.53 253.12 3.83 256.00 5.51C260.56 8.17 264.23 11.86 266.43 16.02C269.40 21.60 270.46 28.60 269.50 36.15C268.90 40.80 267.43 44.69 264.88 48.35C263.49 50.34 261.84 52.10 258.68 54.98C257.65 55.91 256.81 56.71 256.82 56.75C256.82 56.79 257.53 57.26 258.40 57.80C260.91 59.36 262.73 60.61 264.05 61.67C265.83 63.10 267.70 65.02 269.03 66.80C272.02 70.79 274.07 75.74 274.74 80.58C275.04 82.67 275.13 85.43 274.98 87.53C274.59 92.92 273.18 97.70 270.73 101.90C269.54 103.93 268.08 105.77 266.24 107.58C260.76 112.96 253.77 116.04 244.25 117.25C241.33 117.62 239.14 117.78 234.52 117.95C228.98 118.15 224.67 118.18 213.10 118.10ZM328.85 100.88C330.29 100.76 331.10 100.63 332.42 100.29C335.93 99.42 338.88 97.71 341.48 95.04C345.66 90.75 347.94 85.16 348.61 77.53C348.69 76.62 348.68 73.99 348.61 73.03C348.29 69.15 347.47 66.09 345.88 62.82C344.92 60.85 343.93 59.30 342.56 57.65C341.66 56.55 340.08 55.04 339.02 54.25C336.80 52.58 334.74 51.58 332.27 50.96C330.91 50.62 329.84 50.47 328.15 50.39C325.21 50.25 322.18 50.76 319.57 51.84C316.07 53.28 312.61 56.17 310.12 59.75C307.39 63.67 305.77 68.25 305.22 73.63C305.12 74.67 305.07 77.49 305.15 78.48C305.31 80.72 305.57 82.40 306.03 84.28C306.77 87.32 307.91 89.84 309.59 92.17C312.31 95.94 316.20 98.75 320.52 100.05C322.24 100.57 323.45 100.78 325.50 100.92C326.18 100.96 328.09 100.94 328.85 100.88ZM234.05 97.08C236.66 96.85 238.08 96.58 239.77 96.00C242.24 95.16 244.17 93.98 245.91 92.25C247.83 90.33 249.05 88.16 249.52 85.78C249.71 84.83 249.77 84.10 249.73 82.95C249.62 78.89 248.06 75.34 245.29 72.85C242.60 70.43 239.13 68.94 235.12 68.48C233.39 68.28 233.13 68.27 226.42 68.29C218.87 68.31 214.38 68.40 214.24 68.54C214.16 68.62 213.90 70.95 213.80 72.40C213.60 75.56 213.49 84.22 213.60 89.00C213.66 91.72 213.72 92.84 213.88 94.19C214.00 95.26 214.26 96.93 214.31 96.97C214.34 97.00 217.26 97.15 218.25 97.17C218.68 97.17 222.21 97.18 226.10 97.17C232.12 97.17 233.31 97.15 234.05 97.08ZM223.57 48.42C226.53 48.38 229.04 48.25 231.00 48.05C234.23 47.71 236.59 46.98 238.65 45.67C239.45 45.16 240.17 44.57 240.88 43.84C241.58 43.12 241.94 42.65 242.49 41.77C243.08 40.81 243.43 40.06 243.82 38.87C244.56 36.66 244.72 33.75 244.25 31.39C243.84 29.39 243.02 27.66 241.77 26.17C240.44 24.58 238.88 23.47 237.00 22.75C235.05 22.00 233.10 21.68 229.72 21.55C226.99 21.44 214.36 21.52 214.24 21.64C214.18 21.70 213.92 23.67 213.80 25.00C213.67 26.43 213.60 29.19 213.60 32.87C213.60 38.32 213.70 43.13 213.85 44.92C213.94 45.96 214.25 48.22 214.31 48.27C214.39 48.36 219.56 48.50 221.10 48.47C221.53 48.46 222.64 48.44 223.57 48.42Z"/></svg><span>Buono regalo</span></div>
+<div class="b-v-t" id="v-t">1 ora di tecnico</div>
+<div class="b-v-n"><span>Per</span><b id="v-per"></b><span>Da</span><b id="v-da"></b></div>
+<div class="b-v-f">Vale 12 mesi, a Venezia e nelle isole</div>
+</div></div>
+</div>
+<div class="t-strip">
+<div><b>12 mesi</b><span>Per usarlo, quando serve</span></div>
+<div><b>Venezia e isole</b><span>A casa o in ufficio</span></div>
+<div><b>Subito per mail</b><span>Buono in PDF e fattura</span></div>
+</div>
+</div>
 
+<div class="t-block">
+<div class="t-plans-head"><div class="t-sec-head">Come funziona</div></div>
+<div class="b-steps">
+<div class="b-step"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l8 5"/></svg><h3>Scegli le ore</h3><p>Da una a otto</p></div>
+<div class="b-step"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="25" rx="4"/><path d="M6 20h36M12 30h9"/></svg><h3>Paghi</h3><p>Con PayPal o con la carta</p></div>
+<div class="b-step"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="11" width="36" height="27" rx="3"/><path d="M7 13l17 14 17-14"/></svg><h3>Arriva il buono</h3><p>Lo stampi o lo inoltri</p></div>
+<div class="b-step"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 23L24 9l17 14M12 19v20h24V19"/><path d="M17.5 27.5a9.5 9.5 0 0 1 13 0M20.6 31.2a5 5 0 0 1 6.8 0"/><circle cx="24" cy="34.8" r=".7"/></svg><h3>Arriva il tecnico</h3><p>Chi lo riceve ci scrive e fissa il giorno</p></div>
+</div>
+</div>
+
+<div class="t-block shop" id="scegli">
+<div class="t-plans-head"><div class="t-sec-head">Scegli il buono</div><div class="t-plans-sub">Più ore, meno costa l’ora</div></div>
     <form id="ordine" method="post" action="https://buoni.be-bo.it/ordine" novalidate>
       <div class="grid">
         <div>
           <fieldset>
             <legend><span class="n num">1</span>Il buono</legend>
             <div class="opts">
-              <label class="opt"><input type="radio" name="ore" value="1" checked><span class="t">1 ora</span><span class="p num">€70</span></label>
-              <label class="opt"><input type="radio" name="ore" value="2"><span class="t">2 ore</span><span class="p num">€130</span></label>
-              <label class="opt"><input type="radio" name="ore" value="3"><span class="t">3 ore</span><span class="p num">€190</span></label>
-              <label class="opt"><input type="radio" name="ore" value="4"><span class="t">4 ore</span><span class="p num">€250</span></label>
-              <label class="opt"><input type="radio" name="ore" value="5"><span class="t">5 ore</span><span class="p num">€310</span></label>
-              <label class="opt"><input type="radio" name="ore" value="6"><span class="t">6 ore</span><span class="p num">€370</span></label>
-              <label class="opt"><input type="radio" name="ore" value="7"><span class="t">7 ore</span><span class="p num">€430</span></label>
-              <label class="opt"><input type="radio" name="ore" value="8"><span class="t">8 ore</span><span class="p num">€488</span></label>
+              <label class="opt"><input type="radio" name="ore" value="1" checked><span class="t">1 ora</span><span class="p num">€ 70</span></label>
+              <label class="opt"><input type="radio" name="ore" value="2"><span class="t">2 ore</span><span class="p num">€ 130</span></label>
+              <label class="opt"><input type="radio" name="ore" value="3"><span class="t">3 ore</span><span class="p num">€ 190</span></label>
+              <label class="opt"><input type="radio" name="ore" value="4"><span class="t">4 ore</span><span class="p num">€ 250</span></label>
+              <label class="opt"><input type="radio" name="ore" value="5"><span class="t">5 ore</span><span class="p num">€ 310</span></label>
+              <label class="opt"><input type="radio" name="ore" value="6"><span class="t">6 ore</span><span class="p num">€ 370</span></label>
+              <label class="opt"><input type="radio" name="ore" value="7"><span class="t">7 ore</span><span class="p num">€ 430</span></label>
+              <label class="opt"><input type="radio" name="ore" value="8"><span class="t">8 ore</span><span class="p num">€ 488</span></label>
             </div>
-            <p class="hint">Prezzi IVA inclusa. Più ore, meno costa l’ora: con 8 ore l’ora costa <span class="num">€61</span> invece di <span class="num">€70</span>.</p>
+            <p class="hint">Prezzi IVA inclusa. Più ore, meno costa l’ora: con 8 ore l’ora costa <span class="num">€ 61</span> invece di <span class="num">€ 70</span>.</p>
             <span class="sub">Sul buono · facoltativo</span>
             <div class="row">
               <div class="field"><label for="per">Per</label><input id="per" name="per" maxlength="40" autocomplete="off" placeholder="Mamma e papà"><span class="err">Togli i simboli.</span></div>
@@ -302,52 +510,47 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
 
           <label class="check" id="c-consenso"><input type="checkbox" name="consenso" value="si"><span>Ho letto le <a href="#condizioni">condizioni del buono</a> e l’<a href="gdpr.html#buoni">informativa privacy</a>.</span></label>
         </div>
-
-        <aside class="card" aria-label="Riepilogo">
-          <img class="bow" src="natale-2026-fiocco.png" alt="" width="240" height="269">
-          <span class="kicker">Il tuo buono</span>
+        <aside class="b-sum" aria-label="Riepilogo">
+          <div class="t-price-lbl">Il tuo buono</div>
           <h2 id="r-t" class="num">1 ora di tecnico</h2>
-          <div class="price num" id="r-p">€70</div>
-          <div class="vat num" id="r-v">IVA inclusa · €57,38 + IVA</div>
-          <ul>
-            <li>Vale dall’11 gennaio al 30 giugno 2027</li>
+          <div class="price num" id="r-p">€ 70</div>
+          <div class="vat num" id="r-v">IVA inclusa · € 57,38 + IVA</div>
+          <ul class="t-checks t-checks--sm">
+            <li>Vale 12 mesi dal giorno dell’acquisto</li>
             <li>A Venezia e nelle isole</li>
             <li>Buono in PDF e fattura per mail, subito dopo il pagamento</li>
           </ul>
-          <button class="btn pay" type="submit" id="paga">Vai al pagamento · €70</button>
-          <p class="small">Paghi sul sito di PayPal: i dati di pagamento non passano da noi. Ordini fino al 26 dicembre.</p>
+          <button class="b-pay" type="submit" id="paga">Vai al pagamento · € 70</button>
+          <p class="small">Paghi sul sito di PayPal: i dati di pagamento non passano da noi.</p>
         </aside>
       </div>
     </form>
 
     <div class="conferma" id="conferma" hidden>
       <div class="conferma-box" role="dialog" aria-modal="true" aria-labelledby="conf-t">
-        <span class="kicker">Ultimo controllo</span>
+        <span class="t-price-lbl">Ultimo controllo</span>
         <h2 id="conf-t">Controlla i dati prima di pagare</h2>
         <dl id="conf-dati"></dl>
         <p class="small">Questi dati vanno sulla fattura: dopo il pagamento non si cambiano più.</p>
-        <div class="conf-btn"><button type="button" class="btn pay" id="conf-si">Sì, vai al pagamento</button><button type="button" class="btn btn-ghost" id="conf-no">Correggo</button></div>
+        <div class="conf-btn"><button type="button" class="b-pay" id="conf-si">Sì, vai al pagamento</button><button type="button" class="b-no" id="conf-no">Correggo</button></div>
       </div>
     </div>
-  </div>
-</section>
+</div>
 
-<section class="terms" id="condizioni">
-  <div class="wrap">
-    <span class="kicker">Condizioni</span>
-    <h2 class="h2">Come funziona il buono</h2>
-    <dl>
-      <dt>Chi vende</dt><dd>Marchese Alberto (BeBo) · P.IVA <span class="num">04993520271</span> · Venezia · <a href="mailto:info@be-bo.it">info@be-bo.it</a></dd>
-      <dt>Cosa comprende</dt><dd>Da una a otto ore di assistenza informatica di BeBo, a Venezia e nelle isole.</dd>
-      <dt>Validità</dt><dd>Dall’11 gennaio al 30 giugno 2027. Si prenota con una mail o un WhatsApp, citando il numero del buono.</dd>
-      <dt>Prezzo</dt><dd class="num">IVA 22% inclusa: 1 ora €70 · 2 ore €130 · 3 ore €190 · 4 ore €250 · 5 ore €310 · 6 ore €370 · 7 ore €430 · 8 ore €488 (€400 + IVA).</dd>
-      <dt>A parte</dt><dd>Il materiale e le ore in più. Il buono non si converte in denaro.</dd>
-      <dt>Pagamento e fattura</dt><dd>Con PayPal o con la carta, sul sito di PayPal. La fattura è emessa al pagamento, intestata a chi compra, e arriva per mail insieme al buono in PDF.</dd>
-      <dt>Recesso</dt><dd>Entro 14 giorni dall’acquisto puoi annullarlo scrivendo a <a href="mailto:info@be-bo.it">info@be-bo.it</a>: se il buono non è stato usato, ti rimborsiamo tutto.</dd>
-      <dt>Ordini</dt><dd>Fino al 26 dicembre 2026.</dd>
-    </dl>
-  </div>
-</section>
+<div class="t-block" id="condizioni">
+<div class="t-plans-head"><div class="t-sec-head">Condizioni del buono</div></div>
+<dl class="b-terms">
+<div><dt>Chi vende</dt><dd>Marchese Alberto (BeBo) · P.IVA <span class="num">04993520271</span> · Venezia · <a href="mailto:info@be-bo.it">info@be-bo.it</a></dd></div>
+<div><dt>Cosa comprende</dt><dd>Da una a otto ore di assistenza informatica di BeBo, a Venezia e nelle isole.</dd></div>
+<div><dt>Validità</dt><dd>12 mesi dal giorno dell’acquisto. Si prenota con una mail o un WhatsApp, citando il numero del buono.</dd></div>
+<div><dt>Prezzo</dt><dd class="num">IVA 22% inclusa: 1 ora € 70 · 2 ore € 130 · 3 ore € 190 · 4 ore € 250 · 5 ore € 310 · 6 ore € 370 · 7 ore € 430 · 8 ore € 488 (€ 400 + IVA).</dd></div>
+<div><dt>A parte</dt><dd>Il materiale e le ore in più. Il buono non si converte in denaro.</dd></div>
+<div><dt>Pagamento e fattura</dt><dd>Con PayPal o con la carta, sul sito di PayPal. La fattura è emessa al pagamento, intestata a chi compra, e arriva per mail insieme al buono in PDF.</dd></div>
+<div><dt>Recesso</dt><dd>Entro 14 giorni dall’acquisto puoi annullarlo scrivendo a <a href="mailto:info@be-bo.it">info@be-bo.it</a>: se il buono non è stato usato, ti rimborsiamo tutto.</dd></div>
+</dl>
+</div>
+</div>
+</div>
 </main>
 <footer>
   <div class="wrap">
@@ -361,13 +564,12 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
 </footer>
 <script>(function () {
   'use strict';
-  var CHIUSURA = new Date('2026-12-27T00:00:00+01:00'); // da qui gli ordini di Natale sono chiusi
   // prezzi IVA inclusa e imponibile (boss, 09/12/2026): li decide il server, qui si mostrano soltanto
   var PREZZI = { 1: [70, '57,38'], 2: [130, '106,56'], 3: [190, '155,74'], 4: [250, '204,92'],
     5: [310, '254,10'], 6: [370, '303,28'], 7: [430, '352,46'], 8: [488, '400,00'] };
   function buono(n) {
     var x = PREZZI[n] || PREZZI[1];
-    return { t: n + (n === 1 ? ' ora' : ' ore') + ' di tecnico', p: '€' + x[0], v: 'IVA inclusa · €' + x[1] + ' + IVA' };
+    return { t: n + (n === 1 ? ' ora' : ' ore') + ' di tecnico', p: '€ ' + x[0], v: 'IVA inclusa · € ' + x[1] + ' + IVA' };
   }
   // sigle delle province (piu' le vecchie sarde, che qualcuno usa ancora)
   var PROVINCE = ('AG AL AN AO AP AQ AR AT AV BA BG BI BL BN BO BR BS BT BZ CA CB CE CH CI CL CN CO CR CS CT CZ EN FC FE FG FI FM FR GE GO GR ' +
@@ -387,6 +589,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
     var b = buono(+scelto('ore', '1'));
     $('r-t').textContent = b.t; $('r-p').textContent = b.p; $('r-v').textContent = b.v;
     $('paga').textContent = 'Vai al pagamento · ' + b.p;
+    $('v-t').textContent = b.t; $('v-per').textContent = val('per'); $('v-da').textContent = val('da');
   }
   function gruppi() {
     var az = azienda();
@@ -486,6 +689,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
   };
   f.addEventListener('input', function (e) {
     var id = e.target.id;
+    if (id === 'per' || id === 'da') $('v-' + id).textContent = val(id);
     if (FILTRI[id]) { var v = FILTRI[id](e.target.value); if (v !== e.target.value) e.target.value = v; }
     var box = e.target.closest ? e.target.closest('.field') : null;
     if (box && V[id] && (box.classList.contains('bad') || box.classList.contains('good'))) verifica(id);
@@ -557,7 +761,7 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
     $('conf-si').disabled = false; $('conferma').hidden = true; document.body.style.overflow = ''; riepilogo();
   });
 
-  // ---- esito del pagamento e chiusura degli ordini ----
+  // ---- esito del pagamento ----
   function avviso(cls, t, p) {
     $('avviso').className = 'notice on ' + cls; $('avviso-t').textContent = t; $('avviso-p').innerHTML = p;
   }
@@ -567,10 +771,10 @@ a[href^="https://wa.me/"] svg{fill:#25D366}
     avviso('ok', 'Grazie!', 'Il pagamento è andato a buon fine. Tra qualche minuto ti arriva per mail il buono' +
       (/^[0-9]{4}-[0-9]{3}$/.test(n) ? ' n. <strong class="num">' + n + '</strong>' : '') +
       ' in PDF, pronto da regalare, con la fattura. Se non lo vedi, guarda nello spam o scrivi a ' + mail + '.');
-    f.hidden = true;
-  } else if (new Date() >= CHIUSURA || errore === 'chiuso') {
-    avviso('', 'Ordini chiusi', 'Gli ordini dei buoni di Natale si sono chiusi il 26 dicembre. Per un buono regalo scrivi a ' + mail + '.');
-    f.hidden = true;
+    $('scegli').hidden = $('b-cta').hidden = true;
+  } else if (errore === 'chiuso') {
+    avviso('', 'Ordini sospesi', 'In questo momento il sito non prende ordini. Per un buono regalo scrivi a ' + mail + '.');
+    $('scegli').hidden = $('b-cta').hidden = true;
   } else if (esito === 'annullato') {
     avviso('', 'Pagamento annullato', 'Il buono non è stato acquistato e non ti è stato addebitato nulla. Se vuoi, riprova qui sotto.');
   } else if (errore === 'dati') {
